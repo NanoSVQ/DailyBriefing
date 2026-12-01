@@ -1,0 +1,475 @@
+{
+  "meta": {
+    "generated_at": "2026-12-01T12:05:00Z",
+    "trading_date": "2026-12-01",
+    "schema_version": "2.1",
+    "horizon": "intraday_swing",
+    "analyst": "PKA Equipo · Morning Note",
+    "sources_verified": [
+      "CNBC",
+      "Yahoo Finance",
+      "Investing.com",
+      "Benzinga",
+      "Stocktwits",
+      "FXStreet",
+      "FinScans",
+      "Tradingeconomics",
+      "Google Finance",
+      "Morningstar",
+      "MarketBeat",
+      "Zacks"
+    ],
+    "data_quality": "partial"
+  },
+  "market_summary": {
+    "headline": "Futuros al alza en el arranque de diciembre tras un noviembre bajista; Huang, ISM y Ormuz marcan el día",
+    "sentiment": "mixed",
+    "sentiment_score": 0.15,
+    "key_theme": "La subida de tipos de la Fed del 9 de diciembre, prácticamente descontada, frente al rebote de la IA y el repunte del crudo por las tensiones en Ormuz."
+  },
+  "assets": [
+    {
+      "id": "spx",
+      "name": "S&P 500",
+      "ticker": "^GSPC",
+      "price": 7365.0,
+      "prev_close": 7344.73,
+      "change_pct": 0.28,
+      "direction": "up",
+      "level_key_support": 7280,
+      "level_key_resistance": 7400,
+      "bias": "bullish",
+      "signal": "continuation",
+      "note": "El contado cerró el lunes en 7.344,73 (+0,65%) pero selló su tercer mes negativo consecutivo (-3,1%), y los futuros suben un 0,3-0,6% antes de la comparecencia de Jensen Huang y el ISM manufacturero. Precio aproximado implícito en futuros. Aceptar sobre 7.360-7.400 extiende el rebote; perder 7.280 devolvería el índice al rango de noviembre."
+    },
+    {
+      "id": "ndx",
+      "name": "Nasdaq 100",
+      "ticker": "^NDX",
+      "price": 27250.0,
+      "prev_close": 27088.0,
+      "change_pct": 0.6,
+      "direction": "up",
+      "level_key_support": 26900,
+      "level_key_resistance": 27500,
+      "bias": "bullish",
+      "signal": "momentum",
+      "note": "Cerró el lunes en ≈27.065-27.088 (+1,3%) impulsado por memorias, almacenamiento e IA, aunque terminó noviembre con -4,5%. Los futuros suben un 0,2-0,9% según la fuente; precio aproximado. 26.900 es el soporte que valida la ruptura y 27.500 la siguiente resistencia, con el riesgo de titulares sobre exportaciones de chips en la comparecencia de Huang."
+    },
+    {
+      "id": "dax",
+      "name": "DAX 40",
+      "ticker": "^GDAXI",
+      "price": 25450.0,
+      "prev_close": 25373.68,
+      "change_pct": 0.3,
+      "direction": "up",
+      "level_key_support": 25200,
+      "level_key_resistance": 25700,
+      "bias": "neutral",
+      "signal": "wait",
+      "note": "Cerró el lunes en ≈25.374 (-0,3%) tras girarse desde máximos de la sesión, con un -1,8% en noviembre. Precio aproximado: arranca diciembre con leve sesgo comprador acompañando a Wall Street y a un IPC de la eurozona más bajo de lo esperado (3,7%). 25.200 soporte y 25.700 resistencia; sin ruptura de este rango, operativa rotacional."
+    },
+    {
+      "id": "eurusd",
+      "name": "EUR/USD",
+      "ticker": "EURUSD=X",
+      "price": 1.0925,
+      "prev_close": 1.0882,
+      "change_pct": 0.4,
+      "direction": "up",
+      "level_key_support": 1.0864,
+      "level_key_resistance": 1.096,
+      "bias": "neutral",
+      "signal": "reversal",
+      "note": "Rebota un 0,4% hasta 1,0925 desde el mínimo de 22 meses del lunes (1,0864), pese a que el IPC preliminar de la eurozona bajó al 3,7% (consenso 3,9%) y la subyacente al 2,4%. Cierre previo aproximado. El rebote es técnico por la corrección del dólar; mientras no supere 1,0960-1,1000 el diferencial de tipos con la Fed sigue pesando."
+    },
+    {
+      "id": "dxy",
+      "name": "Dólar Index",
+      "ticker": "DX-Y.NYB",
+      "price": 104.1,
+      "prev_close": 104.35,
+      "change_pct": -0.24,
+      "direction": "down",
+      "level_key_support": 103.8,
+      "level_key_resistance": 104.6,
+      "bias": "bullish",
+      "signal": "continuation",
+      "note": "Corrige hasta 104,10 desde el máximo de 20 meses tras encadenar tres meses al alza. Cierre previo aproximado. La subida de la Fed del 9 de diciembre (FedWatch ≈8% de probabilidad de 50 pb) sostiene el sesgo alcista mientras aguante 103,80; ISM y empleo del viernes son los catalizadores."
+    },
+    {
+      "id": "gold",
+      "name": "Oro (XAU/USD)",
+      "ticker": "XAUUSD",
+      "price": 3635.0,
+      "prev_close": 3626.0,
+      "change_pct": 0.25,
+      "direction": "up",
+      "level_key_support": 3600,
+      "level_key_resistance": 3680,
+      "bias": "neutral",
+      "signal": "wait",
+      "note": "Cotiza en 3.630-3.640 $ (+0,25%) tras perder brevemente los 3.600 $ el lunes, presionado por el dólar firme y la expectativa de subida de tipos. Cierre previo aproximado. Sigue bajo las medias de 20 y 50 sesiones: 3.600 $ es el soporte clave y 3.680-3.720 $ la zona que confirmaría el giro."
+    },
+    {
+      "id": "wti",
+      "name": "Petróleo WTI",
+      "ticker": "CL=F",
+      "price": 83.8,
+      "prev_close": 82.4,
+      "change_pct": 1.7,
+      "direction": "up",
+      "level_key_support": 82.5,
+      "level_key_resistance": 85.0,
+      "bias": "bullish",
+      "signal": "momentum",
+      "note": "Sube un 1,7% hasta 83,80 $ (Brent ≈92 $) por los ataques a petroleros y minas en el estrecho de Ormuz, cuyo tránsito se estima en el 48% de lo normal. Cierre previo aproximado. La OPEP+ no cerró acuerdos y aplazó decisiones a junio; superar 85 $ abre recorrido, mientras que perder 82,5 $ devolvería el foco al exceso de oferta de 2027."
+    },
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "ticker": "BTC-USD",
+      "price": 59600.0,
+      "prev_close": 59300.0,
+      "change_pct": 0.51,
+      "direction": "up",
+      "level_key_support": 57500,
+      "level_key_resistance": 62000,
+      "bias": "bearish",
+      "signal": "wait",
+      "note": "Lucha por mantener los 60.000 $ tras su peor mes desde junio de 2022 y salidas récord de los ETF al contado (5.780 M$ en noviembre). Precio y cierre previo aproximados (rango de fuentes 59.300-60.400 $). Soporte crítico 57.500-58.200 $ y resistencia 62.000 $; la Fed restrictiva sigue siendo un viento en contra."
+    }
+  ],
+  "macro_calendar": [
+    {
+      "date": "2026-12-01",
+      "days_ahead": 0,
+      "time_cet": "11:00",
+      "event": "Eurozona IPC preliminar noviembre (a/a) — publicado 3,7%",
+      "importance": "high",
+      "previous": "4,0%",
+      "expected": "3,9%"
+    },
+    {
+      "date": "2026-12-01",
+      "days_ahead": 0,
+      "time_cet": "16:00",
+      "event": "EE.UU. ISM manufacturero noviembre",
+      "importance": "high",
+      "previous": "55,5",
+      "expected": "55,0"
+    },
+    {
+      "date": "2026-12-01",
+      "days_ahead": 0,
+      "time_cet": "16:00",
+      "event": "EE.UU. JOLTS ofertas de empleo octubre",
+      "importance": "medium",
+      "previous": "7,523M",
+      "expected": "7,44M"
+    },
+    {
+      "date": "2026-12-01",
+      "days_ahead": 0,
+      "time_cet": "n/d",
+      "event": "Comparecencia de Jensen Huang (Nvidia) ante el Comité de Exteriores de la Cámara",
+      "importance": "medium",
+      "previous": "n/d",
+      "expected": "n/d"
+    },
+    {
+      "date": "2026-12-02",
+      "days_ahead": 1,
+      "time_cet": "14:15",
+      "event": "EE.UU. ADP empleo privado noviembre",
+      "importance": "medium",
+      "previous": "n/d",
+      "expected": "n/d"
+    },
+    {
+      "date": "2026-12-03",
+      "days_ahead": 2,
+      "time_cet": "16:00",
+      "event": "EE.UU. ISM servicios noviembre",
+      "importance": "high",
+      "previous": "54,5",
+      "expected": "54,6"
+    },
+    {
+      "date": "2026-12-04",
+      "days_ahead": 3,
+      "time_cet": "14:30",
+      "event": "EE.UU. Nóminas no agrícolas noviembre",
+      "importance": "high",
+      "previous": "n/d",
+      "expected": "90K"
+    },
+    {
+      "date": "2026-12-04",
+      "days_ahead": 3,
+      "time_cet": "14:30",
+      "event": "EE.UU. Tasa de desempleo noviembre",
+      "importance": "high",
+      "previous": "n/d",
+      "expected": "4,1%"
+    },
+    {
+      "date": "2026-12-08",
+      "days_ahead": 7,
+      "time_cet": "22:05",
+      "event": "Lululemon resultados Q3 (tras el cierre)",
+      "importance": "low",
+      "previous": "n/d",
+      "expected": "BPA ≈1,01 $"
+    }
+  ],
+  "swing_bias_table": {
+    "bullish": [
+      "spx",
+      "ndx",
+      "dxy",
+      "wti"
+    ],
+    "bearish": [
+      "btc"
+    ],
+    "neutral": [
+      "dax",
+      "eurusd",
+      "gold"
+    ]
+  },
+  "risk_section": {
+    "visible": "La comparecencia de Jensen Huang sobre exportaciones de chips puede generar titulares que reviertan el rebote tecnológico en plena sesión. Un ISM con precios pagados altos reforzaría la apuesta por una Fed más agresiva.",
+    "hidden": "La escalada en Ormuz (minas y misiles) podría disparar el crudo y reavivar la inflación justo antes de la Fed, un riesgo que la renta variable apenas descuenta. Además, los comentarios sobre sustitución de software por IA siguen castigando al software empresarial.",
+    "scenario": "Si el S&P pierde 7.280 tras el ISM, el rebote de finales de noviembre quedaría como un simple pullback dentro de la tendencia bajista de tres meses, con objetivo en la base del balance de noviembre. En ese caso, dólar y crudo actuarían como refugio.",
+    "signal": "Vigilar si el NQ acepta sobre 26.900 en sesión regular y si el DXY recupera 104,60 tras el empleo del viernes. Una ruptura del WTI por encima de 85 $ sería señal de que el riesgo geopolítico se traslada a precios."
+  },
+  "hawk_system": {
+    "special_situation": "BOM_EOM",
+    "consecutive_closes": {
+      "es": 2,
+      "nq": 2,
+      "cl": -2,
+      "gc": -1
+    },
+    "system_readiness": "reduced_size",
+    "system_note": "Primer día de diciembre con flujos de inicio de mes, ISM a las 16:00 y comparecencia de Huang: tamaño reducido en todo el sistema. El setup con mejor EV es el BPB en ES sobre 7.340-7.360 y, en NQ, el pullback a 26.900-27.000 si se mantiene la aceptación; en CL solo continuación tras pullback por la volatilidad geopolítica, y en GC esperar a que defina entre 3.600 y 3.680.",
+    "instruments": [
+      {
+        "id": "es",
+        "name": "E-mini S&P 500",
+        "daily_condition": "DIH",
+        "daily_condition_clarity": "doubtful",
+        "balance_zone_high": 7280,
+        "balance_zone_low": 6970,
+        "weekly_dva_condition": "imbalance_confluent",
+        "price_vs_weekly_pva": "outside_pVA_above",
+        "overnight_context": "Sube un 0,3-0,6% en el Globex manteniéndose sobre el cierre del lunes (7.345) y lejos del techo del balance en 7.280. Sin hueco relevante; el overnight no ha probado zonas de valor previas.",
+        "adr_avg_points": 150,
+        "overnight_range_pct_adr": 30,
+        "remaining_adr_pct": 70,
+        "rvol_premarket": "avg",
+        "setup_priority": "BPB_pVA",
+        "active_red_flags": [
+          "held_through_news"
+        ],
+        "bias_note": "Desequilibrio alcista sobre el balance 6.970-7.280 con W DVA desplazada al alza y precio fuera del pVA por arriba: sesgo alcista. Mejor esperar pullback a 7.340-7.360 y no perseguir antes del ISM de las 16:00."
+      },
+      {
+        "id": "nq",
+        "name": "E-mini Nasdaq 100",
+        "daily_condition": "DIH",
+        "daily_condition_clarity": "doubtful",
+        "balance_zone_high": 26900,
+        "balance_zone_low": 25000,
+        "weekly_dva_condition": "imbalance_confluent",
+        "price_vs_weekly_pva": "outside_pVA_above",
+        "overnight_context": "Extiende el rebote del lunes (+1,3%) con subidas de 0,2-0,9% en el overnight, sosteniéndose sobre el techo del balance en 26.900. Nvidia sube antes de la comparecencia de Huang; riesgo de titulares intradía.",
+        "adr_avg_points": 650,
+        "overnight_range_pct_adr": 35,
+        "remaining_adr_pct": 65,
+        "rvol_premarket": "avg",
+        "setup_priority": "BPB_LTpVA",
+        "active_red_flags": [
+          "held_through_news"
+        ],
+        "bias_note": "Aceptación sobre 26.900 tras la ruptura del balance de noviembre: sesgo alcista con BPB hacia 26.900-27.000. Un regreso por debajo de 26.900 sería un FOBO y anularía el sesgo."
+      },
+      {
+        "id": "cl",
+        "name": "Crude Oil WTI",
+        "daily_condition": "DB",
+        "daily_condition_clarity": "doubtful",
+        "balance_zone_high": 85.0,
+        "balance_zone_low": 82.0,
+        "weekly_dva_condition": "rotational_dissonance",
+        "price_vs_weekly_pva": "inside_pVA",
+        "overnight_context": "Sube un 1,7% hasta 83,80 $ tras los ataques a petroleros en Ormuz, recuperando lo perdido el lunes y acercándose a la parte alta del rango 82-85 $. Overnight amplio por titulares geopolíticos.",
+        "adr_avg_points": 2.8,
+        "overnight_range_pct_adr": 55,
+        "remaining_adr_pct": 45,
+        "rvol_premarket": "above_avg",
+        "setup_priority": "wait",
+        "active_red_flags": [
+          "held_through_news",
+          "after_capitulatory_move"
+        ],
+        "bias_note": "Balance diario 82-85 $ tras la caída capitulativa de noviembre (≈-19%), con la geopolítica empujando al alza: sesgo neutral-alcista. Esperar aceptación fuera del rango (sobre 85 $ o bajo 82 $) antes de operar."
+      },
+      {
+        "id": "gc",
+        "name": "Gold Futures",
+        "daily_condition": "DB",
+        "daily_condition_clarity": "clear",
+        "balance_zone_high": 3720,
+        "balance_zone_low": 3600,
+        "weekly_dva_condition": "rotational_confluent",
+        "price_vs_weekly_pva": "inside_pVA",
+        "overnight_context": "Recupera la zona de 3.630-3.640 $ tras perder brevemente los 3.600 $ el lunes, sin continuación bajista. Rango overnight moderado con el dólar corrigiendo desde máximos.",
+        "adr_avg_points": 55,
+        "overnight_range_pct_adr": 45,
+        "remaining_adr_pct": 55,
+        "rvol_premarket": "avg",
+        "setup_priority": "RPB_pVA",
+        "active_red_flags": [
+          "none"
+        ],
+        "bias_note": "Balance diario 3.600-3.720 $ con W DVA rotacional: sesgo neutral, operar rotaciones desde los extremos. El fallo bajo 3.600 $ del lunes favorece el rebote hacia la mitad alta mientras no se pierda ese nivel."
+      }
+    ]
+  },
+  "watchlist_report": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group",
+      "price": 88.03,
+      "prev_close": 89.68,
+      "change_pct": -1.84,
+      "direction": "down",
+      "position_status": "open",
+      "bias": "bearish",
+      "key_headline": "Alibaba cae un 1,8% mientras avanza una demanda colectiva por riesgos de control de exportaciones vinculados a Megaspeed.",
+      "news_summary": "Cerró el lunes en 88,03 $ (-1,84%). Pesa la demanda colectiva (plazo para demandante principal: 19 de enero) y la inclusión de su filial de Singapur en una lista negra del Pentágono, pese a que el valor subió un 11% en una semana. En positivo, el modelo Qwen4-Max reduce costes de IA un 62-67%; hay recortes de precio objetivo hasta 130 $ por menores márgenes esperados en la nube.",
+      "technical_note": "Cotiza muy por debajo del precio de entrada (109,12 $), con pérdida latente cercana al 19%. Soporte en 87,4 $ (mínimo de la sesión) y resistencia en 91,3 $; tendencia bajista mientras no recupere 92 $."
+    },
+    {
+      "ticker": "CAVA",
+      "name": "CAVA Group",
+      "price": 56.77,
+      "prev_close": 55.73,
+      "change_pct": 1.87,
+      "direction": "up",
+      "position_status": "open",
+      "bias": "neutral",
+      "key_headline": "CAVA sube un 1,9% en una sesión de rebote, aunque los fondos institucionales reducen posiciones.",
+      "news_summary": "Cerró el lunes en 56,77 $ (+1,87%). Tras los resultados del 4 de noviembre hubo recortes de precio objetivo (Mizuho a 54 $, Citi a 65 $), aunque el consenso sigue mayoritariamente en compra; State Street ha vendido unos 3 millones de acciones.",
+      "technical_note": "Cotiza ligeramente por debajo de la entrada (58,06 $). Por encima de la media de 50 sesiones (≈55 $) pero muy lejos de la de 200 (≈70 $); soporte en 54 $ y resistencia en 58-60 $."
+    },
+    {
+      "ticker": "DPZ",
+      "name": "Domino's Pizza",
+      "price": 349.9,
+      "prev_close": 358.3,
+      "change_pct": -2.34,
+      "direction": "down",
+      "position_status": "open",
+      "bias": "neutral",
+      "key_headline": "Domino's cede un 2,3% sin noticia específica, tras una semana de subidas del 2,8%.",
+      "news_summary": "Cerró el lunes en 349,90 $ (-2,34%). El dividendo de 1,99 $ tiene fecha ex el 15 de diciembre. Las opiniones de analistas están divididas: Baird elevó a Sobreponderar con objetivo de 400 $, mientras Citi lo recortó a 308 $ y BNP Paribas inició con Infraponderar (295 $).",
+      "technical_note": "Posición en ganancia (entrada 306,75 $, +14%). Rango del lunes 342,2-354,7 $: 342 $ es el soporte inmediato y 358 $ la resistencia."
+    },
+    {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "price": 101.54,
+      "prev_close": 108.01,
+      "change_pct": -5.99,
+      "direction": "down",
+      "position_status": "open",
+      "bias": "bearish",
+      "key_headline": "Lululemon se desploma un 6% por el escaso tráfico en tiendas y las fuertes promociones del Black Friday.",
+      "news_summary": "Cerró el lunes en 101,54 $ (-5,99%) y perdió la media de 50 sesiones. BMO describe el Black Friday más promocional que ha visto en la marca, lo que dispara las dudas sobre márgenes e inventario. Presenta resultados el 8 de diciembre tras el cierre, el catalizador clave para la posición; hay demandas colectivas en curso.",
+      "technical_note": "Aún en ligera ganancia sobre la entrada (97,98 $), pero el colchón se ha reducido mucho. Soporte en 100-98 $ (zona de entrada) y resistencia en 108 $; valorar proteger la posición antes de los resultados."
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow",
+      "price": 90.68,
+      "prev_close": 92.8,
+      "change_pct": -2.28,
+      "direction": "down",
+      "position_status": "open",
+      "bias": "bearish",
+      "key_headline": "ServiceNow cae un 2,3% al reavivarse el temor a que la IA desplace al software empresarial.",
+      "news_summary": "Cerró el lunes en ≈90,68 $ (-2,3%) tras los comentarios de Dario Amodei sobre sustituir herramientas de software externas. UBS recortó el 24 de noviembre su objetivo de 140 $ a 100 $ (neutral). La caída principal (-26,9%) llegó con los resultados de octubre; los siguientes se esperan hacia el 27 de enero.",
+      "technical_note": "Cotiza muy por debajo de la entrada (129,53 $), con pérdida latente cercana al 30%. Tendencia bajista; soporte en 88-90 $ y resistencia en 93-95 $."
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "price": 142.2,
+      "prev_close": 143.3,
+      "change_pct": -0.77,
+      "direction": "down",
+      "position_status": "open",
+      "bias": "neutral",
+      "key_headline": "PepsiCo simplifica su negocio con 1.000 despidos en Norteamérica.",
+      "news_summary": "Cerró el lunes en ≈142,2 $ (cierre previo aproximado). La compañía anunció recortes de 1.000 empleos en Norteamérica dentro de su plan de eficiencia, subió un 4% el dividendo trimestral (1,48 $, dato de una sola fuente) y renovó su acuerdo con Hyatt. Consenso de precio objetivo en 144,7 $.",
+      "technical_note": "Posición en ganancia (entrada 134,98 $, +5%). Rango del lunes 141,5-144,1 $: soporte en 141,5 $ y resistencia en 144-145 $ (objetivo de consenso)."
+    },
+    {
+      "ticker": "PHAG",
+      "name": "WisdomTree Physical Silver (LSE)",
+      "price": 42.5,
+      "prev_close": 41.4,
+      "change_pct": 2.66,
+      "direction": "up",
+      "position_status": "open",
+      "bias": "bearish",
+      "key_headline": "La plata rebota un 2,6% hasta 44 $/oz, aunque sigue bajo su media de 20 días.",
+      "news_summary": "Precio de PHAG: dato no disponible; el valor indicado es una estimación derivada de la plata spot (≈44,10 $/oz, +2,6%). Nota: PHAG es el ETC de plata física de WisdomTree, no de oro. La plata acumula una caída cercana al 38% en el año, presionada por el dólar fuerte y la Fed.",
+      "technical_note": "Muy por debajo de la entrada (53,28 $), con pérdida latente estimada superior al 20%. En plata spot, la resistencia está en la EMA de 20 días (≈46 $) y el soporte en 42,7 $; sesgo bajista a corto plazo."
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "price": 65.84,
+      "prev_close": 66.63,
+      "change_pct": -1.19,
+      "direction": "down",
+      "position_status": "open",
+      "bias": "bearish",
+      "key_headline": "Uber cae un 1,2% y queda un 29% por debajo de su máximo anual mientras cierra la compra de Delivery Hero.",
+      "news_summary": "Cerró el lunes en 65,84 $ (-1,19%), por detrás del S&P 500. Ya controla un 87,13% del capital de Delivery Hero tras su OPA. La guía del cuarto trimestre prevé reservas brutas de 63.250-65.250 M$ (+18-22%), y UBS mantiene Compra con objetivo de 107 $.",
+      "technical_note": "Por debajo de la entrada (69,48 $). Cotiza bajo la media de 50 sesiones (68,4 $); soporte clave en 63,3-63,5 $ (mínimo de 20 días) y resistencia en 68,4 $."
+    },
+    {
+      "ticker": "VITL",
+      "name": "Vital Farms",
+      "price": 8.8,
+      "prev_close": 8.37,
+      "change_pct": 5.14,
+      "direction": "up",
+      "position_status": "open",
+      "bias": "bearish",
+      "key_headline": "Vital Farms sigue cerca de mínimos anuales tras recortar su guía de 2026 y con ventas de un accionista relevante.",
+      "news_summary": "Cierre del lunes 30: dato no disponible; se usa el último cierre verificado (27 de noviembre, 8,80 $, +5,1%). La compañía recortó su previsión de ingresos de 2026 a unos 730 M$ y espera un EBITDA ajustado negativo; Craig-Hallum elevó a Compra (objetivo 12 $) y Needham recortó a 13 $. Hay ventas de un accionista significativo y análisis que alertan de posible dilución.",
+      "technical_note": "Cotiza ligeramente por encima de la entrada (8,30 $), cerca del mínimo de 52 semanas (7,95 $), que es el soporte clave; resistencia en 9,5-10 $."
+    },
+    {
+      "ticker": "WY",
+      "name": "Weyerhaeuser",
+      "price": 20.78,
+      "prev_close": 20.51,
+      "change_pct": 1.32,
+      "direction": "up",
+      "position_status": "open",
+      "bias": "neutral",
+      "key_headline": "Weyerhaeuser declara un dividendo trimestral de 0,21 $ con fecha ex el 4 de diciembre.",
+      "news_summary": "Cotiza en torno a 20,78 $ (+1,3%; datos intradía contradictorios entre fuentes, cierre previo aproximado). Los resultados del tercer trimestre mostraron presión en productos de madera y estabilidad en terrenos forestales; CIBC rebajó su objetivo a 24 $ y el consenso es «compra moderada» (26,1 $).",
+      "technical_note": "Posición en ganancia (entrada 19,39 $, +7%). Soporte en 20 $ y resistencia en 21,5 $; tendencia lateral."
+    }
+  ]
+}
