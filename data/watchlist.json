@@ -1,11 +1,29 @@
 {
   "watchlist": [
     {
+      "ticker": "36BZ",
+      "name": "36BZ",
+      "exchange": "IBIS2",
+      "position_status": "open",
+      "entry_price": 4.6927,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
       "ticker": "BABA",
       "name": "BABA",
       "exchange": "",
       "position_status": "open",
       "entry_price": 109.1167,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
+      "ticker": "CAT",
+      "name": "CAT",
+      "exchange": "",
+      "position_status": "open",
+      "entry_price": 582.45,
       "entry_date": null,
       "user_note": ""
     },
@@ -19,11 +37,38 @@
       "user_note": ""
     },
     {
+      "ticker": "CELH",
+      "name": "CELH",
+      "exchange": "AMEX",
+      "position_status": "open",
+      "entry_price": 0.0227,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
       "ticker": "DPZ",
       "name": "DPZ",
       "exchange": "",
       "position_status": "open",
       "entry_price": 306.75,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
+      "ticker": "HOOD",
+      "name": "HOOD",
+      "exchange": "",
+      "position_status": "open",
+      "entry_price": 73.9088,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
+      "ticker": "LSTR",
+      "name": "LSTR",
+      "exchange": "",
+      "position_status": "open",
+      "entry_price": 145.3429,
       "entry_date": null,
       "user_note": ""
     },
@@ -59,7 +104,16 @@
       "name": "PHAG",
       "exchange": "LSE",
       "position_status": "open",
-      "entry_price": 53.2817,
+      "entry_price": 47.0292,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
+      "ticker": "QQQ3",
+      "name": "QQQ3",
+      "exchange": "BVME",
+      "position_status": "open",
+      "entry_price": 256.275,
       "entry_date": null,
       "user_note": ""
     },
@@ -78,15 +132,6 @@
       "exchange": "",
       "position_status": "open",
       "entry_price": 8.3043,
-      "entry_date": null,
-      "user_note": ""
-    },
-    {
-      "ticker": "WY",
-      "name": "WY",
-      "exchange": "",
-      "position_status": "open",
-      "entry_price": 19.3917,
       "entry_date": null,
       "user_note": ""
     }
