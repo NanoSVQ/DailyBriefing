@@ -1,202 +1,185 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T12:20:00Z",
-    "trading_date": "2026-12-02",
+    "generated_at": "2026-12-03T12:45:00Z",
+    "trading_date": "2026-12-03",
     "schema_version": "2.1",
     "horizon": "intraday_swing",
     "analyst": "PKA Equipo · Morning Note",
     "sources_verified": [
-      "Investing.com",
       "Yahoo Finance",
-      "Benzinga",
+      "Investing.com",
+      "CNBC",
+      "Nasdaq.com",
       "FXStreet",
-      "TradingEconomics",
       "FinScans",
-      "Reuters (vía Investing.com)",
-      "finanzen.net",
-      "ARIVA.DE",
+      "CoinDesk",
+      "Cointelegraph",
+      "DTN",
+      "GoldSeek",
+      "Newsquawk",
       "Business Upturn",
-      "TMGM",
-      "Upstox",
-      "Business Standard",
-      "EarningsWhispers"
+      "MarketScreener",
+      "Frenzy Capital FedWatch",
+      "Invezz"
     ],
     "data_quality": "partial"
   },
   "market_summary": {
-    "headline": "Nasdaq cede ~1% por Marvell y Nvidia; T-Note sobre 5% y crudo al alza por minas en Ormuz antes del ADP",
+    "headline": "Bitcoin se hunde ~10% por la alerta cuántica de la NSA; futuros de EE.UU. ceden y el euro toca 1,081 antes del NFP",
     "sentiment": "risk_off",
-    "sentiment_score": -0.25,
-    "key_theme": "La subida de tipos de la Fed del 9 de diciembre (≈90% descontada) con el 10 años por encima del 5%, amplificada por la prima geopolítica del crudo en Ormuz."
+    "sentiment_score": -0.35,
+    "key_theme": "La subida de la Fed del 9 de diciembre (~96% descontada) con el 10 años en 5,06% y el dólar sobre 105, agravada por el colapso cripto ligado a la alerta de cifrado post-cuántico."
   },
   "assets": [
     {
       "id": "spx",
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "price": 7392.0,
-      "prev_close": 7404.2,
-      "change_pct": -0.16,
+      "price": 7372.0,
+      "prev_close": 7401.26,
+      "change_pct": -0.4,
       "direction": "down",
       "level_key_support": 7340,
       "level_key_resistance": 7420,
       "bias": "neutral",
       "signal": "wait",
-      "note": "El S&P 500 cerró el martes en 7.404 (+0,81%), tercera sesión alcista seguida, pero los futuros ceden ~0,2% con el 10 años por encima del 5%. Zona 7.400-7.420 actúa como resistencia inmediata; mientras no se acepte por encima, el rebote post-noviembre sigue siendo correctivo. Vigilar reacción al ADP de las 14:15 CET."
+      "note": "El S&P 500 cerró el miércoles prácticamente plano en 7.401,26 (-0,04%) tras un ADP de 76K, y los futuros ceden ~0,4% (implícito ~7.372) con el 10 años en 5,06% y el castigo a Nvidia y a cripto. Sigue atrapado bajo 7.420; la pérdida de 7.340 abriría la puerta a 7.280. Vigilar ISM Servicios (16:00 CET) y la víspera del NFP."
     },
     {
       "id": "ndx",
       "name": "Nasdaq 100",
       "ticker": "^NDX",
-      "price": 27262.0,
-      "prev_close": 27523.77,
-      "change_pct": -0.95,
+      "price": 27270.0,
+      "prev_close": 27367.56,
+      "change_pct": -0.36,
       "direction": "down",
       "level_key_support": 27000,
       "level_key_resistance": 27550,
       "bias": "neutral",
-      "signal": "reversal",
-      "note": "Tras subir un 1,7% el martes por el alivio regulatorio de Huang, el Nasdaq 100 corrige ~0,95% en futuros por la guía de Marvell (-8% premarket) y las críticas de legisladores a Nvidia. El soporte clave está en 27.000; perderlo devolvería el índice al rango de noviembre. Dato del cierre del NDX con una sola fuente."
+      "signal": "wait",
+      "note": "El Nasdaq 100 cerró en 27.367,56 (-0,57%), rompiendo una racha de tres alzas por la caída de Nvidia tras la comparecencia de Huang en el Senado; los futuros ceden otro ~0,35%. El soporte de 27.000 es la línea divisoria del rango de noviembre y 27.550 la resistencia. Las cotizadas cripto (Coinbase -8% premarket) añaden presión, mientras que las de computación cuántica suben."
     },
     {
       "id": "dax",
       "name": "DAX 40",
       "ticker": "^GDAXI",
-      "price": 25610.0,
-      "prev_close": 25558.8,
-      "change_pct": 0.2,
+      "price": 25850.0,
+      "prev_close": 25801.24,
+      "change_pct": 0.19,
       "direction": "up",
-      "level_key_support": 25370,
-      "level_key_resistance": 25700,
+      "level_key_support": 25700,
+      "level_key_resistance": 25900,
       "bias": "bullish",
       "signal": "continuation",
-      "note": "El DAX cerró en 25.558,80 (+0,73%) y abre ~+0,2% apoyado en energía y en una inflación de la eurozona más baja de lo esperado (3,7% vs 3,9%). Resistencia en 25.700; mientras se mantenga sobre 25.370 (cierre del lunes) el sesgo de corto plazo es alcista."
+      "note": "El DAX cerró en 25.801,24 (+0,95%), máximo de dos semanas, y avanza ~0,2% en la apertura impulsado por semiconductores europeos y un euro débil. La antigua resistencia de 25.700 pasa a soporte; 25.900 es la siguiente referencia. Sesgo alcista de corto plazo mientras se mantenga sobre 25.700."
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
       "ticker": "EURUSD=X",
-      "price": 1.086,
+      "price": 1.082,
       "prev_close": 1.0855,
-      "change_pct": 0.05,
-      "direction": "flat",
-      "level_key_support": 1.083,
-      "level_key_resistance": 1.092,
+      "change_pct": -0.32,
+      "direction": "down",
+      "level_key_support": 1.08,
+      "level_key_resistance": 1.0885,
       "bias": "bearish",
       "signal": "momentum",
-      "note": "El euro languidece en mínimos de 20 meses (~1,0860) por el diferencial de política monetaria: Fed con subida descontada al ~90% el 9 de diciembre frente a un IPC de la eurozona más suave. Soporte en 1,0830; solo una recuperación por encima de 1,0920 neutralizaría el sesgo bajista."
+      "note": "El euro encadena cinco sesiones a la baja y marca nuevo mínimo de 20 meses en ~1,0810 por el diferencial Fed-BCE (Fed +25 pb el 9-dic casi asegurada; BCE el 17-dic). El 1,0800 es soporte psicológico con el RSI en sobreventa; solo la recuperación de 1,0885 aliviaría la presión. Un NFP fuerte el viernes apuntaría a 1,0730."
     },
     {
       "id": "dxy",
       "name": "Dólar Index",
       "ticker": "DX-Y.NYB",
-      "price": 104.7,
-      "prev_close": 104.65,
-      "change_pct": 0.05,
-      "direction": "flat",
-      "level_key_support": 104.1,
-      "level_key_resistance": 104.8,
+      "price": 104.95,
+      "prev_close": 104.8,
+      "change_pct": 0.14,
+      "direction": "up",
+      "level_key_support": 104.5,
+      "level_key_resistance": 105.1,
       "bias": "bullish",
-      "signal": "momentum",
-      "note": "El DXY cotiza cerca de máximos de 21 meses (~104,7) tras datos fuertes de EE.UU. y rendimientos al alza. Resistencia inmediata en 104,78-104,80; un ADP fuerte podría impulsar la ruptura, mientras que 104,10 es el soporte de la estructura."
+      "signal": "breakout",
+      "note": "El DXY ha llegado a perforar 105 (máx. ~105,09), nuevo máximo de 21 meses, apoyado en rendimientos sobre el 5% y las apuestas de subida de la Fed. La aceptación sobre 105,10 confirmaría la ruptura; 104,50 es el soporte de la estructura. Riesgo de toma de beneficios previa al NFP."
     },
     {
       "id": "gold",
       "name": "Oro (XAU/USD)",
       "ticker": "XAUUSD",
-      "price": 3620.0,
-      "prev_close": 3607.0,
-      "change_pct": 0.36,
+      "price": 3680.0,
+      "prev_close": 3665.0,
+      "change_pct": 0.41,
       "direction": "up",
-      "level_key_support": 3590,
-      "level_key_resistance": 3660,
+      "level_key_support": 3640,
+      "level_key_resistance": 3720,
       "bias": "neutral",
       "signal": "wait",
-      "note": "El oro rebota tímidamente desde la zona de 3.600 pese al dólar fuerte, apoyado por el riesgo geopolítico en Ormuz. Fuentes divergentes (3.592-3.641 en Comex); el soporte de 3.590-3.600 es crítico y la resistencia está en 3.660. Rendimientos reales altos limitan el recorrido alcista."
+      "note": "El oro cortó una racha de tres caídas con el Comex liquidando +1,43% en 3.651,9 y el spot sube ligeramente hoy hacia ~3.680 (fuentes entre 3.665 y 3.715) pese al dólar en 105. Cotiza en el techo del balance 3.590-3.680/3.720; la refugio frente al hundimiento cripto ayuda, pero los rendimientos reales limitan. Precio con discrepancia entre fuentes."
     },
     {
       "id": "wti",
       "name": "Petróleo WTI",
       "ticker": "CL=F",
       "price": 86.6,
-      "prev_close": 85.55,
-      "change_pct": 1.23,
-      "direction": "up",
-      "level_key_support": 85.0,
-      "level_key_resistance": 88.0,
+      "prev_close": 86.99,
+      "change_pct": -0.45,
+      "direction": "down",
+      "level_key_support": 85.5,
+      "level_key_resistance": 88.1,
       "bias": "bullish",
-      "signal": "momentum",
-      "note": "El WTI amplía la subida de más del 4% del martes (mayor alza diaria en dos meses) tras la explosión de tres petroleros por minas en el estrecho de Ormuz; Brent ~95$. La prima es geopolítica y la AIE prevé superávit, por lo que el riesgo de reversión es alto si no hay nuevos incidentes. Soporte en 85, resistencia en 88; inventarios EIA a las 16:30 CET."
+      "signal": "continuation",
+      "note": "El WTI liquidó en 86,99$ (+0,58$) con máximo en 88,09$ tras nuevas minas en Ormuz que incendiaron dos petroleros, ignorando un aumento de inventarios EIA de 3,3M barriles. Hoy corrige levemente (~86,6$; Brent ~95$). Soporte en 85,5 y resistencia en el máximo de 88,1; la prima geopolítica sostiene el sesgo, pero los inventarios crecientes son un lastre."
     },
     {
       "id": "btc",
       "name": "Bitcoin",
       "ticker": "BTC-USD",
-      "price": 59800.0,
-      "prev_close": 60530.0,
-      "change_pct": -1.21,
+      "price": 56000.0,
+      "prev_close": 59800.0,
+      "change_pct": -6.35,
       "direction": "down",
-      "level_key_support": 58000,
-      "level_key_resistance": 61300,
+      "level_key_support": 52000,
+      "level_key_resistance": 58000,
       "bias": "bearish",
-      "signal": "wait",
-      "note": "Bitcoin vuelve a perder los 60.000$ tras fallar en 61.000-61.300, con mínimo intradía cerca de 57.850$. Noviembre cerró con -23% y salidas récord de ETF (6.200M$); por debajo de 58.000 se aceleraría la venta. Sesgo bajista mientras no recupere 61.300."
+      "signal": "momentum",
+      "note": "Bitcoin se desploma hasta un mínimo de ~52.200$ (-11%, mínimo de ocho meses) tras la declaración conjunta de NSA, CISA y la Casa Blanca urgiendo a adoptar cifrado post-cuántico, con movimientos de carteras de 2009 y liquidaciones masivas; rebota hacia 56.000-57.500$. Las cotizaciones varían mucho según la hora. Sesgo bajista mientras no recupere 58.000$; perder 52.000$ aceleraría la capitulación."
     }
   ],
   "macro_calendar": [
     {
-      "date": "2026-12-02",
-      "days_ahead": 0,
-      "time_cet": "14:15",
-      "event": "ADP Empleo privado (nov)",
-      "importance": "high",
-      "previous": "86K",
-      "expected": "80K"
-    },
-    {
-      "date": "2026-12-02",
-      "days_ahead": 0,
-      "time_cet": "16:30",
-      "event": "EIA Inventarios de crudo",
-      "importance": "medium",
-      "previous": "dato no disponible",
-      "expected": "dato no disponible"
-    },
-    {
       "date": "2026-12-03",
-      "days_ahead": 1,
+      "days_ahead": 0,
       "time_cet": "14:30",
       "event": "Peticiones semanales de desempleo EE.UU.",
       "importance": "medium",
-      "previous": "dato no disponible",
-      "expected": "dato no disponible"
+      "previous": "189K",
+      "expected": "188K"
     },
     {
       "date": "2026-12-03",
-      "days_ahead": 1,
+      "days_ahead": 0,
       "time_cet": "16:00",
       "event": "ISM Servicios (nov)",
       "importance": "high",
       "previous": "54.5",
-      "expected": "54.6"
+      "expected": "54.5"
     },
     {
       "date": "2026-12-04",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "time_cet": "14:30",
       "event": "Nóminas no agrícolas (NFP) y tasa de paro (nov)",
       "importance": "high",
-      "previous": "dato no disponible",
-      "expected": "90K-110K / 4.1%"
+      "previous": "165K / 4.1%",
+      "expected": "86K-92K / 4.1%"
     },
     {
       "date": "2026-12-09",
-      "days_ahead": 7,
+      "days_ahead": 6,
       "time_cet": "20:00",
-      "event": "Decisión de tipos FOMC (Fed)",
+      "event": "Decisión de tipos FOMC (Fed) + proyecciones",
       "importance": "high",
-      "previous": "dato no disponible",
-      "expected": "+25 pb (subida)"
+      "previous": "3.75%-4.00%",
+      "expected": "4.00%-4.25% (+25 pb)"
     }
   ],
   "swing_bias_table": {
@@ -216,21 +199,21 @@
     ]
   },
   "risk_section": {
-    "visible": "El ADP (14:15 CET) y el ISM de servicios de mañana pueden consolidar la subida de la Fed; un dato fuerte empujaría el 10 años más allá del 5% y presionaría a la renta variable de crecimiento.",
-    "hidden": "El mercado descuenta casi al 100% la subida de diciembre, pero solo ~65% de otra en enero: un repricing hacia un ciclo más largo de subidas no está en precio. La prima geopolítica del crudo también puede desinflarse bruscamente.",
-    "scenario": "Si el ADP decepciona, el dólar y los rendimientos podrían corregir con fuerza, reactivando el rebote del Nasdaq por encima de 27.550 y aliviando al oro y a Bitcoin. En ese caso el sesgo neutral-bajista intradía en índices quedaría invalidado.",
-    "signal": "Vigilar si el 10 años acepta por encima del 5,05% tras las nóminas del viernes y si el DXY rompe 104,80. Una ruptura confirmada de ambos señalaría continuación de risk-off hasta la Fed."
+    "visible": "El 10 años en 5,06% y una Fed que sube tipos el 9 de diciembre presionan valoraciones, con el NFP de mañana como catalizador binario. Un ISM Servicios con precios pagados elevados (73) reforzaría el discurso de subida de 50 pb que defiende Waller.",
+    "hidden": "El colapso cripto por la alerta post-cuántica puede contagiarse a renta variable vía desapalancamiento forzado de fondos y cotizadas expuestas a bitcoin. Además, el mercado no descuenta una escalada en Ormuz que lleve el Brent sobre 100$ y realimente la inflación.",
+    "scenario": "Si el ISM y las peticiones de desempleo sorprenden a la baja, los rendimientos podrían ceder desde el 5% y el S&P recuperar 7.420 con rebote del Nasdaq. Un dato débil también frenaría al dólar y permitiría al euro rebotar hacia 1,0885.",
+    "signal": "Vigilar si el T-Note a 10 años consolida sobre el 5% y si el DXY acepta por encima de 105,10 tras el NFP. En cripto, la pérdida de 52.000$ en bitcoin sería señal de capitulación con posible contagio al Nasdaq."
   },
   "hawk_system": {
     "special_situation": "None",
     "consecutive_closes": {
-      "es": 3,
-      "nq": 3,
-      "cl": 1,
-      "gc": -2
+      "es": -1,
+      "nq": -1,
+      "cl": 2,
+      "gc": 1
     },
     "system_readiness": "reduced_size",
-    "system_note": "Lectura del sistema con tamaño reducido: ES y NQ llegan con 3 cierres alcistas seguidos y el NQ abre con un gap bajista que cuestiona la ruptura del martes, por lo que los pullbacks a favor del rebote pierden EV. En CL el contexto direccional es alcista pero con ADR muy consumido tras el +4% de ayer; en GC el día de balance favorece setups de rotación en extremos. Evitar entrar antes del ADP (14:15 CET) y no mantener posiciones a través del dato.",
+    "system_note": "Día de víspera de NFP con riesgo cripto elevado: ES y NQ siguen en balance diario dudoso, por lo que solo tienen EV las rotaciones desde los extremos del balance (7.280-7.420 en ES; 26.900-27.550 en NQ) y fallos en vWap. CL mantiene el desequilibrio alcista pero tras dos días de subida por prima geopolítica conviene tamaño reducido; GC prueba el techo de su balance y favorece rechazo o esperar aceptación. Evitar operar en la ventana del ISM de las 16:00 CET.",
     "instruments": [
       {
         "id": "es",
@@ -241,16 +224,16 @@
         "balance_zone_low": 7280,
         "weekly_dva_condition": "rotational_dissonance",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "Overnight bajista suave (~-0,2%) tras tres sesiones alcistas; el precio retrocede hacia 7.400 sin romper estructura. Sin gap significativo respecto al cierre de liquidación.",
+        "overnight_context": "Overnight bajista (~-0,4%, con un mínimo cercano a -0,6% según Newsquawk) arrastrado por Nvidia y el desplome de bitcoin; el precio se aleja del techo de 7.420 hacia la zona media del balance. Sin gap significativo; el cierre del miércoles fue casi plano.",
         "adr_avg_points": 150,
-        "overnight_range_pct_adr": 22.0,
-        "remaining_adr_pct": 78.0,
-        "rvol_premarket": "avg",
+        "overnight_range_pct_adr": 32.0,
+        "remaining_adr_pct": 68.0,
+        "rvol_premarket": "above_avg",
         "setup_priority": "RPB_pVA",
         "active_red_flags": [
-          "after_3plus_consecutive_closes"
+          "none"
         ],
-        "bias_note": "Balance diario con techo en 7.420 y precio por encima del pVA semanal tras tres cierres alcistas: el sistema favorece rotación más que continuación. Preferible esperar un pullback de rechazo al borde superior del balance o una prueba del pVA antes de operar."
+        "bias_note": "Balance diario 7.280-7.420 con el W DVA rotacional en disonancia: no hay confluencia direccional y el primer cierre negativo tras tres alzas confirma la rotación. Sesgo neutral-bajista intradía; preferir ventas en rechazo de 7.400-7.420 o compras en rechazo del pVA semanal/7.340, evitando rupturas antes del NFP."
       },
       {
         "id": "nq",
@@ -261,17 +244,16 @@
         "balance_zone_low": 26900,
         "weekly_dva_condition": "rotational_dissonance",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "Gap bajista de ~-0,95% overnight por la guía de Marvell (-8%) y las críticas a Huang en el Congreso, devolviendo buena parte de la subida del martes. El mínimo overnight se acerca a la zona 27.200-27.300.",
+        "overnight_context": "Tras el -0,57% del miércoles por Nvidia, los futuros ceden ~0,35% overnight con presión en cotizadas cripto (Coinbase -8%) y alzas en computación cuántica. Hubo intentos de recuperación hasta terreno positivo según algunas fuentes, señal de rango overnight amplio.",
         "adr_avg_points": 650,
-        "overnight_range_pct_adr": 45.0,
-        "remaining_adr_pct": 55.0,
+        "overnight_range_pct_adr": 40.0,
+        "remaining_adr_pct": 60.0,
         "rvol_premarket": "above_avg",
         "setup_priority": "FS_vWap",
         "active_red_flags": [
-          "after_3plus_consecutive_closes",
-          "against_recent_BO"
+          "against_recent_FOBO"
         ],
-        "bias_note": "La ruptura del martes hacia 27.500 queda en entredicho por el gap bajista, y el W DVA rotacional con disonancia no da confluencia direccional. Sesgo neutral-bajista intradía: solo fallos en vWap con confirmación de order flow; evitar compras agresivas hasta que se recupere 27.550."
+        "bias_note": "La ruptura fallida sobre 27.500 del martes devolvió al NQ al balance 26.900-27.550 y el W DVA no da confluencia. Sesgo neutral-bajista: solo fallos en vWap con confirmación de order flow, vigilando 27.000 como soporte clave."
       },
       {
         "id": "cl",
@@ -282,16 +264,16 @@
         "balance_zone_low": null,
         "weekly_dva_condition": "imbalance_confluent",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "Extensión alcista overnight hasta ~86,7$ tras el +4% del martes por las explosiones de petroleros en Ormuz. Aceptación por encima de 85,5 sin rellenar el hueco.",
+        "overnight_context": "Tras liquidar en 86,99$ (máx. 88,09$) por nuevas minas en Ormuz, el crudo recorta ~0,4% en Asia y Europa hasta ~86,6$. El retroceso es ordenado y se mantiene por encima de 85,5$.",
         "adr_avg_points": 2.8,
-        "overnight_range_pct_adr": 38.0,
-        "remaining_adr_pct": 62.0,
-        "rvol_premarket": "above_avg",
+        "overnight_range_pct_adr": 35.0,
+        "remaining_adr_pct": 65.0,
+        "rvol_premarket": "avg",
         "setup_priority": "BPB_LTpVA",
         "active_red_flags": [
           "after_capitulatory_move"
         ],
-        "bias_note": "Desequilibrio diario alcista claro con W DVA confluente y precio fuera del pVA por arriba: el sistema favorece pullbacks de continuación hacia 85,5-86. El riesgo es la prima geopolítica: un titular de desescalada o inventarios EIA bajistas (16:30 CET) pueden provocar una reversión violenta."
+        "bias_note": "Desequilibrio diario alcista claro con W DVA confluente y dos cierres positivos seguidos: el sistema favorece pullbacks de continuación hacia 85,5-86. El aumento de inventarios EIA (+3,3M) y una posible desescalada son el riesgo de reversión."
       },
       {
         "id": "gc",
@@ -302,149 +284,149 @@
         "balance_zone_low": 3590,
         "weekly_dva_condition": "rotational_confluent",
         "price_vs_weekly_pva": "inside_pVA",
-        "overnight_context": "Overnight volátil con cotizaciones entre 3.592 y 3.641 según la fuente; el precio defiende de nuevo la zona de 3.590-3.600 y rebota.",
+        "overnight_context": "Tras el rebote del +1,43% del miércoles (liquidación 3.651,9 en Comex), el oro sube ligeramente overnight y prueba el techo del balance en la zona 3.680, con discrepancias entre fuentes (3.665-3.715 spot).",
         "adr_avg_points": 55,
-        "overnight_range_pct_adr": 60.0,
-        "remaining_adr_pct": 40.0,
+        "overnight_range_pct_adr": 45.0,
+        "remaining_adr_pct": 55.0,
         "rvol_premarket": "avg",
         "setup_priority": "RPB_pVA",
         "active_red_flags": [
           "none"
         ],
-        "bias_note": "Balance diario claro entre 3.590 y 3.680 con precio dentro del pVA semanal: el sistema favorece rotaciones desde los extremos, no rupturas. Compras en rechazo de 3.590-3.600 y ventas en rechazo de 3.660-3.680, con el dólar en máximos como viento en contra."
+        "bias_note": "Balance diario claro 3.590-3.680 con W DVA rotacional confluente: el sistema favorece el rechazo del techo salvo aceptación clara por encima de 3.680-3.720. Con el dólar en 105 como viento en contra, preferir ventas en rechazo del extremo superior y esperar si se acepta por arriba."
       }
     ]
   },
   "watchlist_report": [
     {
       "ticker": "BABA",
-      "name": "Alibaba Group",
-      "price": 88.03,
-      "prev_close": 88.03,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "name": "Alibaba Group (ADR)",
+      "price": 88.24,
+      "prev_close": 88.55,
+      "change_pct": -0.35,
+      "direction": "down",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "Alibaba sigue presionada por el temor a nuevas restricciones de EE.UU. al acceso a chips avanzados de Nvidia.",
-      "news_summary": "Las búsquedas no devuelven noticias específicas del 1-2 de diciembre. El último catalizador fueron los resultados del 2T fiscal (19-24 nov) y el riesgo regulatorio sobre chips de IA, que ha llevado al valor desde ~108$ a principios de noviembre a la zona de 86-88$. La posición está por debajo del precio de entrada (109,12$).",
-      "technical_note": "Precio actual: dato no disponible (referencia último dato verificado ~88$). Tendencia bajista de corto plazo desde 108$; soporte en la zona de 86$ (mínimo del 17 nov) y resistencia en 95$."
+      "key_headline": "Sin catalizadores propios en 48h; el ADR sigue cerca de mínimos anuales mientras Hong Kong cede un 0,74%.",
+      "news_summary": "No hay noticias específicas de Alibaba en las últimas 24-48h; pesan la rebaja de Morgan Stanley a Equal Weight (objetivo 90), la inclusión de una filial de Singapur en una lista negra de EE.UU. y una demanda colectiva con plazo el 19-ene-2027. La comparecencia de Huang en el Senado reaviva el riesgo de titulares sobre exportación de chips a China. La posición pierde ~19% frente a la entrada (109,12).",
+      "technical_note": "Cierre de 88,24 (-0,35%) en tendencia bajista (≈-39% en el año). Soporte en 85 y después en el mínimo de 52 semanas (80,96); resistencia en 90-92. Sin premarket verificado."
     },
     {
       "ticker": "CAVA",
       "name": "CAVA Group",
-      "price": 56.77,
-      "prev_close": 56.77,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "price": 60.05,
+      "prev_close": 57.78,
+      "change_pct": 3.93,
+      "direction": "up",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "Sin noticias relevantes en las últimas 48h; el foco sigue en el crecimiento de restaurantes tras los resultados del 3T.",
-      "news_summary": "CAVA publicó resultados del 3T el 4 de noviembre y mantiene su objetivo de ~70 aperturas en 2026 y 1.000 locales en 2032. Próximos resultados previstos para el 23 de febrero de 2027. Sin catalizadores inmediatos identificados.",
-      "technical_note": "Precio actual: dato no disponible (referencia ~56,8$). Cotiza ligeramente por debajo del precio de entrada (58,06$); soporte en la zona de 52-53$ y resistencia en 60$."
+      "bias": "bullish",
+      "key_headline": "TD Cowen la elige \"best idea\" para 2027 (Buy, objetivo 76) y Bernstein fija objetivo de 80.",
+      "news_summary": "CAVA subió un 3,9% el miércoles tras el respaldo de TD Cowen (mejor idea 2027) y Bernstein (objetivo 80), y abrió su primer restaurante en Nevada (Las Vegas). Acumula +8,3% en la semana y la posición vuelve a ganancias (+3,4% sobre 58,06). No hay catalizadores programados en las próximas dos semanas.",
+      "technical_note": "Rebote de corto plazo dentro de una tendencia de fondo bajista (rango 52 semanas 48,82-98,79). Soporte en 57,2-57,8 (antiguo cierre) y resistencia en 62 y luego 65. After-hours con datos divergentes (58,7-60,3)."
     },
     {
       "ticker": "DPZ",
       "name": "Domino's Pizza",
-      "price": 349.9,
-      "prev_close": 349.9,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "price": 351.25,
+      "prev_close": 351.69,
+      "change_pct": -0.13,
+      "direction": "down",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "Sin noticias específicas en las últimas 48h; el valor se mantiene cerca del objetivo medio de analistas (~359$).",
-      "news_summary": "No se han encontrado titulares nuevos para Domino's en los últimos dos días. El consenso de 30 analistas es 'Comprar' con precio objetivo medio de ~359$. La posición acumula una ganancia significativa sobre la entrada (306,75$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~350$). Tendencia alcista desde los 313$ de finales de octubre; soporte en 340$ y resistencia en 360$, cerca del objetivo de consenso."
+      "key_headline": "Baird eleva a Outperform con objetivo 400 y JPMorgan sube su objetivo a 360 (Overweight).",
+      "news_summary": "Oleada de mejoras: Baird a Outperform (objetivo 400 desde 320), JPMorgan objetivo 360 y BTIG reitera Compra; TD Cowen mantiene Hold tras reunirse con el nuevo CEO Joe Jordan, alertando de una demanda más suave en EE.UU. Ex-dividendo de 1,99$ el 15-dic. La posición gana ~14,5% sobre la entrada (306,75).",
+      "technical_note": "Consolida en 351 (-0,13%) bajo la resistencia de 354-355 (máximo del 1-dic) y 360. Soportes en 345 y 340; sesgo alcista moderado mientras aguante 345."
     },
     {
       "ticker": "LULU",
       "name": "Lululemon Athletica",
-      "price": 101.54,
-      "prev_close": 101.54,
-      "change_pct": 0.0,
+      "price": 103.91,
+      "prev_close": 103.89,
+      "change_pct": 0.02,
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Lululemon presentará resultados del 3T fiscal el 9-10 de diciembre tras el cierre: catalizador clave para la posición.",
-      "news_summary": "Las fuentes sitúan la publicación del 3T el 9 de diciembre (EarningsWhispers) o el 10 (Unusual Whales), con consenso de BPA de 0,97$ e ingresos de 2.310M$. Tras el informe de septiembre la acción cayó un 17%, por lo que se espera alta volatilidad. Posición abierta con ligera ganancia sobre la entrada (97,98$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~101,5$). Soporte en 97-98$ (precio de entrada) y resistencia en 110$; valorar reducir riesgo antes de resultados."
+      "key_headline": "Resultados del 3T confirmados para el martes 8-dic tras el cierre; las opciones descuentan un movimiento de ±11%.",
+      "news_summary": "Lululemon publicará el 8-dic tras el cierre (conferencia 16:30 ET) con un consenso de BPA ~1,01$ e ingresos ~2.310M$, por encima de su guía de 0,93-0,98$. UBS recorta el objetivo a 101 (Neutral) y Morgan Stanley mantiene Underweight con objetivo 87, mientras Michael Burry ha vuelto a comprar. La posición gana ~6% sobre 97,98: evento binario a gestionar antes del martes.",
+      "technical_note": "Plano en 103,91 tras recuperar del -6,4% del lunes (101,06). Soporte en 101 y luego 97-98 (zona de entrada); resistencia en 105,3 y 108. Tendencia de fondo bajista, sesgo neutral hasta resultados."
     },
     {
       "ticker": "NOW",
       "name": "ServiceNow",
-      "price": 90.68,
-      "prev_close": 90.68,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "price": 90.04,
+      "prev_close": 90.58,
+      "change_pct": -0.6,
+      "direction": "down",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "ServiceNow sigue lastrada por la caída de más del 25% tras los resultados del 3T y la preocupación por la competencia de la IA.",
-      "news_summary": "No hay noticias nuevas en las últimas 48h. El valor se desplomó tras los resultados del 28 de octubre por dudas sobre la disrupción de la IA en el software; el consenso de analistas mantiene objetivo en ~155$. El retroceso del Nasdaq en premarket (-0,95%) es un viento en contra hoy. Posición claramente por debajo de la entrada (129,53$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~90,7$). Tendencia bajista; soporte en la zona de 88-90$ y resistencia en 100$ y luego 112$."
+      "key_headline": "Tercera sesión bajista seguida hasta mínimos pese a ampliar su alianza con AWS para gobernanza de agentes de IA.",
+      "news_summary": "ServiceNow amplió su colaboración con AWS para gobernar agentes de IA, que JPMorgan valora positivamente, pero el valor sigue castigado por la rotación fuera del software y una investigación a inversores de Pomerantz. Cae ~17,5% en tres meses y la posición pierde ~30% frente a la entrada (129,53). Sin catalizadores programados en dos semanas.",
+      "technical_note": "Cierre en 90,04 (-0,60%) en tendencia bajista clara. Soporte en 88-88,2 (mínimos recientes) y resistencia en 91,4 y 95; una pérdida de 88 abriría nuevos mínimos."
     },
     {
       "ticker": "PEP",
       "name": "PepsiCo",
-      "price": 142.2,
-      "prev_close": 142.2,
-      "change_pct": 0.0,
+      "price": 141.37,
+      "prev_close": 141.28,
+      "change_pct": 0.06,
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Sin noticias nuevas en 48h; persiste el impacto de la rebaja de previsiones de beneficio de la compañía.",
-      "news_summary": "No se han identificado catalizadores específicos en los últimos dos días. Un informe reciente apunta a que PepsiCo recortó su previsión de beneficios, aunque el consenso de analistas se sitúa en ~142$. Valor defensivo que puede beneficiarse de la rotación fuera de tecnología. Posición en ganancia sobre la entrada (134,98$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~142$; las fuentes muestran cotizaciones contradictorias). Soporte en 135$ y resistencia en 148$."
+      "key_headline": "PepsiCo cotiza ex-dividendo (1,48$) el viernes 4-dic: hay que mantener la posición al cierre de hoy para cobrarlo.",
+      "news_summary": "Joaquin Duato se incorpora al consejo de PepsiCo y Regal Entertainment habría firmado un acuerdo de suministro con Coca-Cola (no verificado en detalle). El ex-dividendo de 1,48$ es mañana, 4-dic. La posición gana ~4,7% sobre la entrada (134,98); el consenso es Mantener con objetivo ~141.",
+      "technical_note": "Lateral en 141,37 (+0,06%) dentro del rango 140-143,4. Soportes en 140 y 138; resistencia en 143,4 y 145. Sesgo neutral, con el ajuste por dividendo restando ~1,5$ mañana."
     },
     {
       "ticker": "PHAG",
       "name": "WisdomTree Physical Silver (LSE)",
-      "price": 42.5,
+      "price": 43.2,
       "prev_close": 42.5,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "change_pct": 1.65,
+      "direction": "up",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "La plata cotiza en torno a 43$/oz presionada por el dólar fuerte y rendimientos altos, con apoyo geopolítico.",
-      "news_summary": "PHAG replica el precio de la plata física. La plata ronda los 43,1$/oz según NordFX, lastrada por el dólar en máximos de 21 meses y el 10 años por encima del 5%, aunque las tensiones en Ormuz dan algo de soporte a los metales. Posición por debajo de la entrada (53,28).",
-      "technical_note": "Precio actual de PHAG: dato no disponible (referencia ~42,5). Sigue la tendencia bajista del metal; soporte en la zona de 41 y resistencia en 45."
+      "key_headline": "La plata rebota entre un 1,5% y un 2% hasta ~44$/oz, aunque acumula -12% en el mes por el dólar fuerte y el 10 años en 5%.",
+      "news_summary": "Precio de PHAG: dato no disponible (las fuentes dan cotizaciones contradictorias y sin fecha). La plata al contado subió el 2-dic hasta 43,8-44,1$/oz, aunque cae ~12% en un mes y ~25% en un año, presionada por la Fed restrictiva y los rendimientos sobre el 5%. La posición está claramente por debajo de la entrada (53,28).",
+      "technical_note": "Precio actual de PHAG: dato no disponible (referencia estimada ~43,2 a partir de la plata). Tendencia bajista de medio plazo con rebote de corto; soporte en la zona de mínimos de 52 semanas (41,5-42,8) y resistencia en 46-47."
     },
     {
       "ticker": "UBER",
       "name": "Uber Technologies",
-      "price": 65.84,
-      "prev_close": 65.84,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "price": 66.13,
+      "prev_close": 65.96,
+      "change_pct": 0.26,
+      "direction": "up",
       "position_status": "open",
-      "bias": "bearish",
-      "key_headline": "Sin noticias relevantes en 48h; el valor sigue cerca de mínimos de 52 semanas (~65,4$).",
-      "news_summary": "No se han encontrado titulares nuevos sobre Uber para el 1-2 de diciembre. El valor cotiza cerca de su mínimo de 52 semanas con PER ~15, mientras Morgan Stanley mantiene Sobreponderar con objetivo de 110$. Posición por debajo de la entrada (69,48$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~65,8$). Soporte crítico en 65,4$ (mínimo anual); por debajo se abriría espacio bajista. Resistencia en 70$."
+      "bias": "neutral",
+      "key_headline": "Uber lanza con Motional su robotaxi totalmente sin conductor en Las Vegas.",
+      "news_summary": "Uber estrenó el 2-dic un servicio de robotaxi sin conductor con Motional en Las Vegas y prueba vehículos de Lucid/Nuro en la Bahía de San Francisco; ya controla ~87% de Delivery Hero. Aun así cotiza cerca de mínimos anuales y la posición pierde ~4,8% sobre la entrada (69,48). Sin catalizadores programados en dos semanas.",
+      "technical_note": "Cierre en 66,13 (+0,26%) cerca del mínimo de 52 semanas (63,29, 20-nov). Resistencia en 67,1 y 70; sesgo neutral-bajista mientras no recupere 67."
     },
     {
       "ticker": "VITL",
       "name": "Vital Farms",
-      "price": 8.8,
-      "prev_close": 8.8,
+      "price": 8.55,
+      "prev_close": 8.55,
       "change_pct": 0.0,
       "direction": "flat",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "Sin noticias específicas en las últimas 48h; el valor sigue deprimido tras la fuerte caída del otoño.",
-      "news_summary": "No se han encontrado noticias de Vital Farms de finales de noviembre o diciembre. Los analistas mantienen mayoritariamente 'Mantener' con objetivos muy por encima del precio (13-20$). Posición en ligera ganancia sobre la entrada (8,30$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~8,8$). Soporte en 8,3$ (precio de entrada) y resistencia en 10,5$ (nivel de principios de noviembre)."
+      "bias": "bearish",
+      "key_headline": "Sin noticias en las últimas 48h; el valor sigue lastrado por la rebaja de guía del 3T y ventas de su principal accionista.",
+      "news_summary": "Precio de cierre del 1 y 2 de diciembre: dato no disponible. No hay noticias recientes; pesan los resultados del 3T con rebaja de guía (-10% el 3-nov), la venta de 23.250 acciones del fundador Matthew O'Hayer a 9,63$ y el recorte de objetivo de Needham a 13$. El rumor de exclusión de bolsa (15-25$/acción) sigue sin confirmarse.",
+      "technical_note": "Precio actual: dato no disponible (referencia 8,55$, cierre del 27-nov). Soporte en 8,2-8,3 (zona de entrada) y mínimo de 52 semanas en 7,95; resistencia en 9,0 y 9,6."
     },
     {
       "ticker": "WY",
       "name": "Weyerhaeuser",
-      "price": 20.78,
-      "prev_close": 20.78,
-      "change_pct": 0.0,
-      "direction": "flat",
+      "price": 20.61,
+      "prev_close": 20.71,
+      "change_pct": -0.48,
+      "direction": "down",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Weyerhaeuser cotiza ex-dividendo en torno al 4 de diciembre (dividendo trimestral de 0,21$ pagadero el 18 de diciembre).",
-      "news_summary": "El consejo declaró el 12 de noviembre un dividendo de 0,21$ por acción, con fecha de registro el 4 de diciembre. Los resultados del 3T (29 oct) mostraron un BPA de 0,08$ con ventas de 1.900M$, con debilidad en Wood Products. Los tipos largos por encima del 5% pesan sobre las REIT. Posición en ganancia sobre la entrada (19,39$).",
-      "technical_note": "Precio actual: dato no disponible (referencia ~20,8$). Soporte en 19,4$ y resistencia en 21,5$; esperar un ajuste de ~0,21$ en la fecha ex-dividendo."
+      "key_headline": "Weyerhaeuser cotiza ex-dividendo (0,21$) el viernes 4-dic, sin otras novedades.",
+      "news_summary": "Sin noticias relevantes en 48h; la compañía guió un 4T moderadamente inferior al 3T y presenta resultados el 28-ene-2027. Ex-dividendo de 0,21$ el 4-dic (pago el 18-dic). La posición gana ~6,3% sobre la entrada (19,39).",
+      "technical_note": "Cierre en 20,61 (-0,48%) en rango. Soporte en 20,0 y 19,4; resistencia en 21,0. Sesgo neutral, sensible a la subida de tipos por su perfil inmobiliario."
     }
   ]
 }
