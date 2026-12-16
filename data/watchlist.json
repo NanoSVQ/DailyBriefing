@@ -64,6 +64,24 @@
       "user_note": ""
     },
     {
+      "ticker": "KNX",
+      "name": "KNX",
+      "exchange": "",
+      "position_status": "open",
+      "entry_price": 61.3056,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
+      "ticker": "KRMN",
+      "name": "KRMN",
+      "exchange": "AMEX",
+      "position_status": "open",
+      "entry_price": 7.6026,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
       "ticker": "LSTR",
       "name": "LSTR",
       "exchange": "",
@@ -87,6 +105,15 @@
       "exchange": "",
       "position_status": "open",
       "entry_price": 129.5345,
+      "entry_date": null,
+      "user_note": ""
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "exchange": "AMEX",
+      "position_status": "open",
+      "entry_price": 1.0519,
       "entry_date": null,
       "user_note": ""
     },
