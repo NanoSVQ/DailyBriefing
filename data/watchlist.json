@@ -37,8 +37,8 @@
       "user_note": ""
     },
     {
-      "ticker": "CELH",
-      "name": "CELH",
+      "ticker": "CELH.JAN15'27.55.CALL",
+      "name": "CELH.JAN15'27.55.CALL",
       "exchange": "AMEX",
       "position_status": "open",
       "entry_price": 0.0227,
@@ -73,8 +73,8 @@
       "user_note": ""
     },
     {
-      "ticker": "KRMN",
-      "name": "KRMN",
+      "ticker": "KRMN.JUN17'27.30.CALL",
+      "name": "KRMN.JUN17'27.30.CALL",
       "exchange": "AMEX",
       "position_status": "open",
       "entry_price": 7.6026,
@@ -109,8 +109,8 @@
       "user_note": ""
     },
     {
-      "ticker": "NVDA",
-      "name": "NVDA",
+      "ticker": "NVDA.MAR19'27.200.CALL",
+      "name": "NVDA.MAR19'27.200.CALL",
       "exchange": "AMEX",
       "position_status": "open",
       "entry_price": 1.0519,
