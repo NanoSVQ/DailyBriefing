@@ -1,178 +1,180 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T12:12:28Z",
-    "trading_date": "2026-12-21",
+    "generated_at": "2026-12-22T12:10:50Z",
+    "trading_date": "2026-12-22",
     "schema_version": "2.1",
     "horizon": "intraday_swing",
     "analyst": "PKA Equipo · Morning Note",
     "sources_verified": [
-      "Bloomberg (vía SWI)",
-      "CNBC",
       "Yahoo Finance",
-      "Investing.com",
+      "CNBC",
+      "Seeking Alpha",
+      "Newsquawk",
+      "Kitco",
       "FXStreet",
-      "FXEmpire",
-      "Morningstar",
-      "dpa-AFX / ARIVA",
-      "Reuters",
-      "ABC News",
+      "FX Leaders",
+      "finanzen.at / dpa-AFX",
       "Trading Economics",
-      "Fortune",
-      "Cryptotimes"
+      "Forbes",
+      "ABC News",
+      "StockAnalysis",
+      "MarketBeat",
+      "CryptoNews",
+      "FX168"
     ],
     "data_quality": "partial"
   },
   "market_summary": {
-    "headline": "Rebote de Wall Street se extiende a Asia y Europa; crudo sube por ataques en Oriente Medio antes del PCE",
-    "sentiment": "risk_on",
-    "sentiment_score": 0.3,
-    "key_theme": "Alivio en tecnología y semis tras la triple hechicería récord frente a una Fed con subida de enero descontada (~84%) y el PCE del miércoles en una semana festiva."
+    "headline": "La ley de chips de EE.UU. frena el rally tecnológico: Nasdaq a la baja, DAX al alza y oro en mínimos de 3 semanas",
+    "sentiment": "mixed",
+    "sentiment_score": -0.1,
+    "key_theme": "El Congreso aprueba restringir la venta de chips de IA a China y Pekín amenaza con represalias, con el 10 años por encima del 5% y el PCE mañana."
   },
   "assets": [
     {
       "id": "spx",
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "price": 7323.0,
-      "prev_close": 7301.33,
-      "change_pct": 0.3,
-      "direction": "up",
-      "level_key_support": 7197,
+      "price": 7325.0,
+      "prev_close": 7349.16,
+      "change_pct": -0.33,
+      "direction": "down",
+      "level_key_support": 7300,
       "level_key_resistance": 7405,
       "bias": "bullish",
-      "signal": "continuation",
-      "note": "Precio indicado por futuros (+0,3% premarket); el viernes cerró en 7.301,33 (+1,46%) tras subir un 5,9% en tres sesiones desde 6.893, en la triple hechicería récord. Soporte en el cierre del jueves (7.197) y resistencia en la zona de 7.400-7.405 de principios de diciembre. Vigilar que no se pierda 7.200 en una semana corta y de poco volumen antes del PCE."
+      "signal": "wait",
+      "note": "Precio indicado por futuros (en torno a -0,3% premarket); el lunes cerró en 7.349,16 (+0,66%), cuarta subida seguida. Soporte en 7.300 (cierre del viernes) y después en 7.200; resistencia en 7.400-7.405. Vigilar si la debilidad de los semiconductores se contagia al resto, porque los futuros del Dow aguantan en positivo."
     },
     {
       "id": "ndx",
       "name": "Nasdaq 100",
       "ticker": "^NDX",
-      "price": 27966.0,
-      "prev_close": 27826.76,
-      "change_pct": 0.5,
-      "direction": "up",
+      "price": 27591.0,
+      "prev_close": 27897.92,
+      "change_pct": -1.1,
+      "direction": "down",
       "level_key_support": 27406,
-      "level_key_resistance": 28600,
-      "bias": "bullish",
-      "signal": "continuation",
-      "note": "Precio indicado por futuros (+0,5%); el viernes cerró en 27.826,76 (+1,53%), saliendo de la zona de corrección, y hoy entra en vigor el reajuste anual del índice. Asia acompaña (TSMC +3,5%, Kospi y Taiwán por encima del +2,5%). Soporte en 27.406 (cierre del jueves) y resistencia en 28.600; perder 27.400 invalidaría el rebote."
+      "level_key_resistance": 28040,
+      "bias": "neutral",
+      "signal": "wait",
+      "note": "Precio indicado por futuros (en torno a -1,1% premarket) tras cerrar el lunes en 27.897,92 (+0,26%), lejos del máximo del día (28.038,60). La ley de control de exportación de chips golpea a Nvidia (cerca de -5%) y AMD. Perder 27.406 invalidaría el rebote; recuperar 28.040 lo reactivaría."
     },
     {
       "id": "dax",
       "name": "DAX",
       "ticker": "^GDAXI",
-      "price": 25666.41,
-      "prev_close": 25464.88,
-      "change_pct": 0.79,
+      "price": 25946.63,
+      "prev_close": 25786.97,
+      "change_pct": 0.62,
       "direction": "up",
-      "level_key_support": 25465,
-      "level_key_resistance": 26000,
+      "level_key_support": 25787,
+      "level_key_resistance": 26027,
       "bias": "bullish",
       "signal": "continuation",
-      "note": "Abre la semana navideña con +0,8% (25.666 a las 09:33) tras cerrar el viernes en 25.464,88 (+1,15%), con apoyo de Asia y la tecnología estadounidense. Soporte en el cierre del viernes y resistencia psicológica en 26.000. Xetra cierra el 24 y 25-dic: liquidez decreciente."
+      "note": "Sube un 0,62% hasta 25.946,63 (12:44 CET) tras abrir en torno a 26.027 y ceder parte del avance; el lunes cerró en 25.786,97 (+1,26%). El 26.000 es la referencia: hace falta un cierre por encima para apuntar al máximo anual (27.001,67). Soporte en el cierre del lunes; Xetra cierra el 24 y el 25-dic."
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
       "ticker": "EURUSD=X",
       "price": 1.0686,
-      "prev_close": 1.067,
-      "change_pct": 0.15,
-      "direction": "up",
+      "prev_close": 1.0706,
+      "change_pct": -0.19,
+      "direction": "down",
       "level_key_support": 1.065,
-      "level_key_resistance": 1.076,
+      "level_key_resistance": 1.0717,
       "bias": "bearish",
       "signal": "wait",
-      "note": "Cotiza cerca de 1,0686, a poca distancia del mínimo de 21 meses; el cierre previo es aproximado (el dólar subió un 0,38% el viernes). El diferencial a favor de la Fed (subida de enero descontada en torno al 84%) pesa frente al BCE en el 2,75%. Por debajo de 1,0760 el sesgo sigue bajista; atención al PCE del miércoles."
+      "note": "Devuelve parte del rebote del lunes y cotiza cerca de 1,0686 (referencia previa: 1,0706 el lunes por la noche). Acumula nueve semanas de caídas frente al dólar. Mientras no recupere 1,0717 el sesgo es bajista; el PCE del miércoles es el detonante."
     },
     {
       "id": "dxy",
       "name": "Índice dólar (DXY)",
       "ticker": "DX-Y.NYB",
-      "price": 106.27,
-      "prev_close": 106.48,
-      "change_pct": -0.2,
-      "direction": "down",
+      "price": 106.25,
+      "prev_close": 106.06,
+      "change_pct": 0.18,
+      "direction": "up",
       "level_key_support": 106.0,
-      "level_key_resistance": 106.6,
+      "level_key_resistance": 106.65,
       "bias": "bullish",
       "signal": "wait",
-      "note": "Cede un 0,2% hasta 106,27 en Asia, cerca de su máximo de 21 meses; el cierre previo se deriva de ese -0,2%. Los rendimientos del 10 años en torno al 5% y el 2 años en el 4,815% sostienen la estructura alcista. Un PCE subyacente por encima del 3,3% podría llevarlo a nuevos máximos."
+      "note": "Cotiza en torno a 106,25, a poca distancia del máximo de 21 meses (106,65); la referencia previa (106,06) es una lectura del lunes en sesión, no un cierre oficial. El 10 años por encima del 5% y una subida de la Fed en enero descontada al 82,7% lo sostienen. Superar 106,65 tras el PCE confirmaría la continuación."
     },
     {
       "id": "gold",
       "name": "Oro (XAU/USD)",
       "ticker": "GC=F",
-      "price": 3652.0,
-      "prev_close": 3673.6,
-      "change_pct": -0.59,
+      "price": 3598.0,
+      "prev_close": 3617.1,
+      "change_pct": -0.53,
       "direction": "down",
-      "level_key_support": 3628,
-      "level_key_resistance": 3700,
+      "level_key_support": 3575,
+      "level_key_resistance": 3635,
       "bias": "bearish",
       "signal": "continuation",
-      "note": "Spot en torno a 3.645-3.655 $ el lunes, tras caer un 1,6% el viernes y cerca de un 2% en la semana; cotiza por debajo de todas sus medias principales. El sesgo bajista se mantiene por debajo de 3.700 $ con un dólar fuerte y rendimientos del 5%; soporte en el mínimo de la sesión asiática (~3.628 $)."
+      "note": "Precio spot: cotiza en torno a 3.598 $, en mínimos de tres semanas, tras ceder cerca de un 1,1% el lunes (referencia previa: 3.617,10 $ a última hora). Los rendimientos por encima del 5% siguen pesando. Perder 3.600 $ con aceptación abre 3.575 $ y 3.536 $; la resistencia está en 3.625-3.635 $."
     },
     {
       "id": "wti",
       "name": "Petróleo WTI",
       "ticker": "CL=F",
-      "price": 81.19,
-      "prev_close": 80.71,
-      "change_pct": 0.59,
-      "direction": "up",
-      "level_key_support": 78.0,
+      "price": 81.6,
+      "prev_close": 81.67,
+      "change_pct": -0.09,
+      "direction": "down",
+      "level_key_support": 80.7,
       "level_key_resistance": 82.5,
       "bias": "bullish",
-      "signal": "momentum",
-      "note": "El contrato de febrero sube un 0,6% hasta 81,19 $ (Brent 90,50 $) por los ataques de Irán contra petroleros y de los hutíes contra instalaciones saudíes; el cierre previo se deriva de esa subida. El contrato de enero vence hoy, así que hay que ir con cuidado con la liquidez del rollover. Por encima de 82,5 $ se abriría la extensión; la prima de riesgo podría deshacerse si los flujos de exportación siguen cerca de los niveles previos a la guerra."
+      "signal": "wait",
+      "note": "El contrato de febrero cotiza plano en 81,60 $ tras liquidar el lunes en 81,67 $ (+1,2%); el Brent ronda 90,6 $. Los ataques a buques en Ormuz sostienen la prima de riesgo, frente al aumento de las exportaciones saudíes. Por encima de 82,5 $ se abre la extensión; perder 80,7 $ enfriaría el impulso."
     },
     {
       "id": "btc",
       "name": "Bitcoin",
       "ticker": "BTC-USD",
-      "price": 45900.0,
-      "prev_close": 44414.0,
-      "change_pct": 3.35,
-      "direction": "up",
-      "level_key_support": 45000,
+      "price": 44830.0,
+      "prev_close": 45048.0,
+      "change_pct": -0.48,
+      "direction": "down",
+      "level_key_support": 44400,
       "level_key_resistance": 47000,
       "bias": "bearish",
-      "signal": "wait",
-      "note": "Cotiza en torno a 45.900 $ (cierre de referencia del viernes 18-dic: 44.414 $), tras superar los 47.000 $ el fin de semana sin consolidar. Pierde un 2,4% en la semana y un 48% en 2026, con el índice de miedo y codicia en 14 (miedo extremo). Perder 45.000 $ reabriría la zona de 42.500 $; en 47.000 $ hay resistencia."
+      "signal": "continuation",
+      "note": "Cotiza en 44.830 $ (08:07 UTC), por debajo de 45.000 $ y tras cerrar el lunes en 45.048 $. Los ETF al contado perdieron 216,6 M$ el lunes y el índice de miedo está en 12. El rechazo repetido en 46.000-47.000 $ mantiene el sesgo bajista; perder 44.400 $ deja expuesta la zona de 42.500 $."
     }
   ],
   "macro_calendar": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "days_ahead": 0,
-      "time_cet": "02:15",
-      "event": "China: tipos LPR 1 y 5 años (diciembre)",
-      "importance": "medium",
-      "previous": "3,0% / 3,5%",
-      "expected": "3,0% / 3,5% (sin cambios, confirmado)"
+      "time_cet": "16:00",
+      "event": "EE.UU.: confianza del consumidor Conference Board (dic)",
+      "importance": "high",
+      "previous": "103,3",
+      "expected": "101,5"
     },
     {
       "date": "2026-12-22",
-      "days_ahead": 1,
+      "days_ahead": 0,
       "time_cet": "16:00",
-      "event": "EE.UU.: confianza del consumidor Conference Board (dic)",
-      "importance": "medium",
-      "previous": "n/d",
-      "expected": "n/d"
+      "event": "EE.UU.: índice manufacturero de la Fed de Richmond (dic)",
+      "importance": "low",
+      "previous": "3",
+      "expected": "4"
     },
     {
       "date": "2026-12-23",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "time_cet": "14:30",
       "event": "EE.UU.: PCE subyacente de noviembre (interanual)",
       "importance": "high",
-      "previous": "n/d",
-      "expected": "3,3%"
+      "previous": "3,3%",
+      "expected": "3,3% (+0,2% mensual)"
     },
     {
       "date": "2026-12-23",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "time_cet": "14:30",
       "event": "EE.UU.: PIB 3T 2026 (3ª estimación)",
       "importance": "high",
@@ -181,45 +183,71 @@
     },
     {
       "date": "2026-12-23",
-      "days_ahead": 2,
+      "days_ahead": 1,
       "time_cet": "14:30",
       "event": "EE.UU.: pedidos de bienes duraderos (nov)",
       "importance": "medium",
       "previous": "n/d",
-      "expected": "-0,5%"
+      "expected": "entre -0,5% y -0,7%"
     },
     {
       "date": "2026-12-23",
-      "days_ahead": 2,
+      "days_ahead": 1,
+      "time_cet": "14:30",
+      "event": "EE.UU.: peticiones iniciales de desempleo (adelantadas por el festivo; algún calendario mantiene el jueves)",
+      "importance": "medium",
+      "previous": "181.000",
+      "expected": "190.000 aprox."
+    },
+    {
+      "date": "2026-12-23",
+      "days_ahead": 1,
       "time_cet": "16:00",
       "event": "EE.UU.: ventas de viviendas nuevas (nov)",
       "importance": "low",
-      "previous": "n/d",
-      "expected": "n/d"
+      "previous": "701.000",
+      "expected": "650.000-660.000"
     },
     {
       "date": "2026-12-24",
-      "days_ahead": 3,
-      "time_cet": "14:30",
-      "event": "EE.UU.: peticiones iniciales de subsidio por desempleo (cierre anticipado de Wall Street; Xetra cerrado)",
-      "importance": "medium",
-      "previous": "n/d",
-      "expected": "n/d"
+      "days_ahead": 2,
+      "time_cet": "19:00",
+      "event": "Cierre anticipado de Wall Street (13:00 ET); Xetra cerrado",
+      "importance": "low",
+      "previous": "-",
+      "expected": "-"
     },
     {
       "date": "2026-12-25",
-      "days_ahead": 4,
+      "days_ahead": 3,
       "time_cet": "00:00",
       "event": "Navidad: mercados de EE.UU. y Europa cerrados",
       "importance": "low",
       "previous": "-",
       "expected": "-"
+    },
+    {
+      "date": "2026-12-28",
+      "days_ahead": 6,
+      "time_cet": "14:30",
+      "event": "EE.UU.: balanza comercial de bienes, avance (nov)",
+      "importance": "low",
+      "previous": "-149.500 M$",
+      "expected": "n/d"
+    },
+    {
+      "date": "2026-12-29",
+      "days_ahead": 7,
+      "time_cet": "15:00",
+      "event": "EE.UU.: precios de vivienda Case-Shiller (oct)",
+      "importance": "low",
+      "previous": "n/d",
+      "expected": "n/d"
     }
   ],
   "swing_bias_table": {
     "bullish": [
       "spx",
-      "ndx",
       "dax",
       "dxy",
       "wti"
@@ -229,24 +257,26 @@
       "gold",
       "btc"
     ],
-    "neutral": []
+    "neutral": [
+      "ndx"
+    ]
   },
   "risk_section": {
-    "visible": "El PCE subyacente del miércoles (3,3% esperado): una lectura superior consolidaría la subida de la Fed en enero y llevaría el 10 años por encima del 5%. Con la liquidez de una semana festiva, el movimiento se amplificaría.",
-    "hidden": "La escalada de ataques de Irán contra petroleros y de los hutíes contra Arabia Saudí podría convertir la prima de riesgo del crudo en una interrupción real de la oferta. Eso reavivaría la inflación justo cuando la Fed ya está endureciendo.",
-    "scenario": "Si el S&P pierde 7.200, el rebote de tres sesiones quedaría como un rally de cobertura dentro del balance y el mercado volvería a 6.900-7.000. El oro y el bitcoin seguirían débiles con un dólar en máximos.",
-    "signal": "Vigilar el 2 años de EE.UU. (4,815%) y el DXY en 106,5: una ruptura al alza tras el PCE confirmaría el riesgo de nuevas subidas. En renta variable, la aceptación por encima de 7.400 en el S&P abriría el rally de Navidad."
+    "visible": "La ley de exportación de chips, aprobada por 331-0, presiona a Nvidia y a los semiconductores y puede extender las caídas al resto de la tecnología. Hoy a las 16:00 CET se publica la confianza del consumidor (101,5 esperado).",
+    "hidden": "Si Trump firma la ley y Pekín responde, peligraría la tregua comercial entre ambos países. Con la poca liquidez navideña, el ajuste podría ser brusco y coincidir con un petróleo caro por Ormuz.",
+    "scenario": "Si el Nasdaq 100 absorbe el gap y recupera 27.898, la caída quedaría en una pausa del rally y el S&P 500 podría atacar 7.400. Si el S&P 500 pierde 7.300, el retroceso apuntaría a 7.200.",
+    "signal": "Vigilar el PCE subyacente del miércoles (3,3% esperado) junto al 10 años en el 5% y el DXY en 106,65. También la decisión de Trump sobre la ley de chips: firma o veto."
   },
   "hawk_system": {
-    "special_situation": "Rollover",
+    "special_situation": "None",
     "consecutive_closes": {
-      "es": 3,
-      "nq": 3,
-      "cl": -1,
-      "gc": -2
+      "es": 4,
+      "nq": 4,
+      "cl": 1,
+      "gc": -3
     },
     "system_readiness": "reduced_size",
-    "system_note": "Semana festiva con liquidez decreciente y el vencimiento del contrato de enero del CL hoy: tamaño reducido en todo el sistema. En índices tiene valor esperado comprar retrocesos hacia el pVA alto semanal, pero tras tres cierres alcistas seguidos (+5,9%) no conviene perseguir aperturas extendidas. En el oro, vender rebotes hacia el pVA bajo; en el crudo, esperar a que se complete el rollover y a que pasen los titulares de Oriente Medio.",
+    "system_note": "Tamaño reducido: el ES y el NQ llegan con cuatro cierres alcistas seguidos y poca liquidez navideña, con confianza del consumidor a las 16:00 y PCE mañana. El mayor valor esperado está en vender rebotes en el oro y en esperar el pullback del ES; evitar perseguir el gap bajista del NQ. El ADR, el volumen relativo y las áreas de valor son estimaciones a partir de precios publicados, no lecturas de perfil de volumen: conviene contrastarlas en la plataforma.",
     "instruments": [
       {
         "id": "es",
@@ -257,16 +287,16 @@
         "balance_zone_low": 6893,
         "weekly_dva_condition": "imbalance_confluent",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "Futuros +0,3% de madrugada, extendiendo el rally de tres sesiones con Asia en verde (MSCI Asia-Pacífico hasta +1,8%). Sin gap relevante frente al cierre del viernes; niveles expresados en equivalente al contado (el ESH7 cotiza con prima de base).",
+        "overnight_context": "Futuros entre ligeras subidas al inicio de la noche y caídas del 0,2-0,4% por la mañana, tras aprobar la Cámara la ley de chips. Niveles en equivalente al contado (el ESH7 cotizaba en torno a 7.424 al inicio de la sesión nocturna); rango nocturno estimado.",
         "adr_avg_points": 110,
-        "overnight_range_pct_adr": 30,
-        "remaining_adr_pct": 70,
+        "overnight_range_pct_adr": 32,
+        "remaining_adr_pct": 68,
         "rvol_premarket": "below_avg",
         "setup_priority": "BPB_pVA",
         "active_red_flags": [
           "after_3plus_consecutive_closes"
         ],
-        "bias_note": "Balance diario amplio (6.893-7.405) con el precio en la mitad alta y el valor semanal migrando al alza: sesgo alcista. Comprar solo en el pullback hacia 7.200 (VAH semanal previo); por debajo de ahí, el rebote sería un fallo dentro del balance."
+        "bias_note": "Balance diario amplio con el precio en la parte alta y el valor semanal migrando al alza: sesgo alcista, pero extendido. Esperar un pullback hacia 7.300 o 7.200 con respuesta compradora; sin aceptación sobre 7.405 no hay ruptura."
       },
       {
         "id": "nq",
@@ -275,18 +305,18 @@
         "daily_condition_clarity": "doubtful",
         "balance_zone_high": 28600,
         "balance_zone_low": 27406,
-        "weekly_dva_condition": "imbalance_confluent",
+        "weekly_dva_condition": "imbalance_dissonance",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "Futuros +0,5% con la renta variable asiática tirando de los semis (TSMC +3,5%); hoy entra en vigor el reajuste anual del NDX. Sin pruebas de mínimos nocturnos relevantes.",
+        "overnight_context": "Gap bajista en torno al 1-1,2% con Nvidia cerca de -5% y AMD -4,8% en premarket por la ley de exportación de chips; el Kospi cayó un 2,2%. Rango nocturno estimado, ya muy consumido.",
         "adr_avg_points": 480,
-        "overnight_range_pct_adr": 30,
-        "remaining_adr_pct": 70,
-        "rvol_premarket": "avg",
-        "setup_priority": "BPB_pVA",
+        "overnight_range_pct_adr": 80,
+        "remaining_adr_pct": 20,
+        "rvol_premarket": "above_avg",
+        "setup_priority": "wait",
         "active_red_flags": [
           "after_3plus_consecutive_closes"
         ],
-        "bias_note": "Tras un +4,4% y un +1,5% en dos sesiones, el NQ rota dentro de 27.400-28.600 con el valor semanal subiendo: sesgo alcista moderado. Preferible comprar retrocesos a 27.400-27.600; evitar largos en la extensión hacia 28.600 sin aceptación."
+        "bias_note": "El rebote semanal choca con un gap bajista por noticias dentro del balance 27.406-28.600: sesgo neutral. No vender en mínimos con el ADR casi agotado; esperar la reacción en 27.406 o la recuperación del cierre del lunes (27.898)."
       },
       {
         "id": "cl",
@@ -297,16 +327,16 @@
         "balance_zone_low": 77.0,
         "weekly_dva_condition": "imbalance_confluent",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "El Feb sube un 0,6% hasta 81,19 $ por los ataques de Irán contra petroleros y los proyectiles en Ormuz del domingo; el contrato de enero vence hoy. La semana pasada fue de +5% desde los mínimos de cuatro meses.",
+        "overnight_context": "El febrero cotiza plano entre 81,25 y 82 $ aproximadamente, tras subir un 1,2% el lunes por los ataques en Ormuz. El contrato de enero venció ayer: el rollover ya está completado.",
         "adr_avg_points": 3.2,
-        "overnight_range_pct_adr": 35,
-        "remaining_adr_pct": 65,
-        "rvol_premarket": "above_avg",
-        "setup_priority": "wait",
+        "overnight_range_pct_adr": 25,
+        "remaining_adr_pct": 75,
+        "rvol_premarket": "below_avg",
+        "setup_priority": "Intraday_breakout",
         "active_red_flags": [
           "none"
         ],
-        "bias_note": "Imbalance alcista impulsado por titulares hacia el techo del balance de 77-82,5 $, con el valor semanal desplazado arriba. Esperar a que se complete el rollover y a la aceptación por encima de 82,5 $ (o al rechazo) antes de operar."
+        "bias_note": "Sesgo alcista moderado en el techo del balance 77-82,5 $, dependiente de titulares. Operar solo la aceptación por encima de 82,5 $; un rechazo claro devolvería el precio hacia 80,7 $."
       },
       {
         "id": "gc",
@@ -317,16 +347,16 @@
         "balance_zone_low": null,
         "weekly_dva_condition": "imbalance_confluent",
         "price_vs_weekly_pva": "outside_pVA_below",
-        "overnight_context": "Extiende la caída del viernes (-1,6%) con un mínimo asiático cerca de 3.628 $ y rebotes rechazados por debajo de 3.700 $. El dólar cerca de máximos de 21 meses y el 10 años en el 5% presionan.",
+        "overnight_context": "Mínimos de tres semanas: el spot pasa de unos 3.620 $ en Asia a la zona de 3.598 $ en Europa, probando el nivel de 3.600 $. Niveles referidos al spot; el futuro de febrero cotiza con prima.",
         "adr_avg_points": 65,
-        "overnight_range_pct_adr": 65,
-        "remaining_adr_pct": 35,
-        "rvol_premarket": "above_avg",
+        "overnight_range_pct_adr": 35,
+        "remaining_adr_pct": 65,
+        "rvol_premarket": "avg",
         "setup_priority": "RPB_pVA",
         "active_red_flags": [
-          "none"
+          "after_3plus_consecutive_closes"
         ],
-        "bias_note": "Imbalance bajista claro, con el valor semanal migrando a la baja y el precio fuera del pVA por abajo. Vender rebotes hacia 3.690-3.700 $; con el ADR ya consumido en un 65%, evitar ventas en mínimos."
+        "bias_note": "Imbalance bajista claro, confirmado por el valor semanal a la baja: vender rebotes hacia 3.625-3.635 $ con objetivo 3.575 $. Tras tres cierres bajistas seguidos, no vender en mínimos sin pullback y reducir riesgo antes del PCE."
       }
     ]
   },
@@ -339,10 +369,10 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "El PBoC mantiene las LPR (3,0%/3,5%) por 19º mes y un alto cargo promete una política fiscal más proactiva en 2027.",
-      "news_summary": "Las tasas de referencia no cambian y Shanghái sube un 0,2% hasta 3.625 (Shenzhen +0,8%), sin estímulo monetario nuevo. Impacto probable: neutral a corto plazo, con apoyo moderado por la promesa fiscal y el tono de riesgo positivo en Asia. El fondo cotiza en EUR, así que un dólar fuerte frente al euro y el USD/CNY influyen en el valor en euros. Próximo catalizador: los PMI oficiales del 31-dic; un dato por encima de 50 favorecería la posición.",
-      "technical_note": "Dato no disponible para la cotización del ETF. El CSI 300 cerró en 3.990,70 el 18-dic; en 4.000 está la resistencia psicológica. El precio de entrada es 4,69 €.",
+      "bias": "bearish",
+      "key_headline": "El CSI 300 cae un 0,78% y el ChiNext un 3,4% tras aprobar el Congreso de EE.UU. nuevas restricciones a la exportación de chips.",
+      "news_summary": "La Cámara aprobó por 331-0 la ley, que ahora espera la decisión de Trump, y Pekín amenaza con represalias; semiconductores y comunicaciones lideran las caídas, mientras bancos y licores resisten. Impacto probable: negativo para el fondo, aunque el CSI 300 cae menos que los índices tecnológicos; al cotizar en EUR, el tipo USD/CNY y el euro también influyen. Un veto de Trump o un PMI por encima de 50 el 31-dic favorecería la posición; la firma y las represalias la perjudicarían.",
+      "technical_note": "Cotización del ETF: dato no disponible. El CSI 300 cerró en 3.956,55 y se aleja de la resistencia de 4.000; el Shanghái Composite, en 3.603,06 (-0,59%), tiene soporte en 3.595. El precio de entrada es 4,69 €.",
       "next_catalyst": {
         "date": "2026-12-31",
         "label": "PMI oficiales (NBS) de China de diciembre"
@@ -351,15 +381,15 @@
     {
       "ticker": "BABA",
       "name": "Alibaba Group (ADR)",
-      "price": 83.64,
-      "prev_close": 83.58,
-      "change_pct": 0.07,
+      "price": 84.72,
+      "prev_close": 83.64,
+      "change_pct": 1.29,
       "direction": "up",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "Alibaba se estabiliza en 83-86 $ tras caer un 19% en un mes por el escrutinio de EE.UU. a los flujos de chips de Nvidia.",
-      "news_summary": "Recortaron el precio objetivo a 130 $ (manteniendo la compra) por la revisión de la valoración de la nube, y la presentación del modelo de vídeo HappyWan quedó eclipsada por las ventas generales. En Hong Kong, 9988 cerró en 81,45 HKD (-0,67%) el 18-dic; impacto probable: el rebote asiático de hoy (Hang Seng cerca de +1%) puede dar un alivio temporal. Próximo catalizador: los PMI de China del 31-dic y cualquier noticia sobre restricciones de chips.",
-      "technical_note": "Cerró en 83,64 $, por debajo de la entrada (109,12 $) y en tendencia bajista de LH/LL desde los 105 $ de noviembre. Soporte en 83-85 $; la resistencia está en 88 $ (nivel del 1-dic).",
+      "bias": "bearish",
+      "key_headline": "Alibaba cae más de un 3% en Hong Kong tras la ley de chips de EE.UU., lo que anticipa una apertura débil del ADR.",
+      "news_summary": "El ADR subió un 1,3% el lunes, antes de la votación de la Cámara, pero el martes la acción de Hong Kong rondó 81,5 HKD con fuertes caídas. La ley limita el acceso de China a chips avanzados de IA y Comercio prepara una norma contra el acceso remoto a computación en EE.UU.; impacto probable: negativo para la nube y la IA de Alibaba. Próximo catalizador: la decisión de Trump sobre la ley (sin fecha) y los PMI del 31-dic.",
+      "technical_note": "Cerró en 84,72 $, por debajo de la entrada (109,12 $) y en tendencia bajista. Soporte en 83,6 $, en riesgo hoy por la caída en Hong Kong; resistencia en 88 $.",
       "next_catalyst": {
         "date": "2026-12-31",
         "label": "PMI oficiales (NBS) de China de diciembre"
@@ -368,15 +398,15 @@
     {
       "ticker": "CAT",
       "name": "Caterpillar",
-      "price": 571.11,
-      "prev_close": 569.64,
-      "change_pct": 0.26,
+      "price": 581.44,
+      "prev_close": 571.11,
+      "change_pct": 1.81,
       "direction": "up",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "Caterpillar cierra plano (+0,26%) en un día de subida general y queda rezagado frente a la tecnología.",
-      "news_summary": "No hay noticias específicas de la compañía en 24-48 h; el valor depende del ciclo industrial y del gasto en infraestructura y centros de datos, frenado por rendimientos cerca del 5% y una Fed con una subida descontada para enero. Impacto probable: un PIB 3T sólido y unos bienes duraderos mejores de lo esperado (-0,5% esperado) el 23-dic favorecerían la posición; un PCE caliente la perjudicaría por los tipos.",
-      "technical_note": "Cerró en 571,11 $ (rango del día 565,76-579,72 $), por debajo de la entrada (582,45 $). Resistencia en 580 $ y soporte en 565 $; el mínimo de 52 semanas está en 508 $.",
+      "bias": "bullish",
+      "key_headline": "Caterpillar sube un 1,8% hasta 581,44 $ y queda a un paso del precio de entrada.",
+      "news_summary": "No hay noticias propias del lunes; el apoyo reciente viene de Barclays, que el 16-dic mejoró el valor a sobreponderar con objetivo de 625 $. Impacto probable: la rotación de tecnología hacia industriales, con los futuros del Dow en positivo, lo favorece. Mañana, unos bienes duraderos y un PIB sólidos ayudarían; un PCE alto pesaría por los tipos.",
+      "technical_note": "Cerró en 581,44 $ frente a la entrada de 582,45 $. Resistencia en 580-583 $, cuya superación apuntaría a 600 $; soporte en 571 $ y 565 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "Bienes duraderos y PIB 3T de EE.UU."
@@ -385,15 +415,15 @@
     {
       "ticker": "CAVA",
       "name": "CAVA Group",
-      "price": 56.45,
-      "prev_close": 54.68,
-      "change_pct": 3.24,
-      "direction": "up",
+      "price": 54.99,
+      "prev_close": 56.45,
+      "change_pct": -2.59,
+      "direction": "down",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "CAVA rebota un 3,2% el viernes, aunque sigue perdiendo un 7,8% en la semana.",
-      "news_summary": "No hay noticias corporativas recientes; el valor se mueve con el consumo discrecional y el apetito por el riesgo en crecimiento. GuruFocus lo considera infravalorado según su modelo propio. Impacto probable: la confianza del consumidor del 22-dic es el dato más relevante; una lectura débil perjudicaría la posición.",
-      "technical_note": "Cerró en 56,45 $, por debajo de la entrada (58,06 $). Resistencia en 58-60 $ (niveles del 2 y el 14-dic) y soporte en 54,5 $; el mínimo de 52 semanas está en 48,82 $.",
+      "bias": "bearish",
+      "key_headline": "CAVA cede un 2,6% hasta 54,99 $ y borra buena parte del rebote del viernes.",
+      "news_summary": "No se han encontrado noticias corporativas; domina el sentimiento sobre el consumo discrecional y los valores de crecimiento, con tipos por encima del 5%. Impacto probable: una confianza del consumidor por encima de 101,5 hoy a las 16:00 favorecería la posición y una lectura débil la perjudicaría.",
+      "technical_note": "Cerró en 54,99 $ (rango 54,58-57,00 $), por debajo de la entrada (58,06 $). Soporte en 54,6 $ y después en el mínimo de 52 semanas (48,82 $); resistencia en 57-58 $.",
       "next_catalyst": {
         "date": "2026-12-22",
         "label": "Confianza del consumidor Conference Board"
@@ -408,9 +438,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "CELH cotiza en torno a 35,80 $, a un 54% del strike de 55 $ y con solo 25 días hasta el vencimiento.",
-      "news_summary": "El subyacente ha rebotado desde 30,93 $ (2-dic) gracias a una ampliación de 300 M$ de la recompra, pero aún pierde más de un 25% en el año. Impacto probable: para una CALL comprada tan fuera de dinero, la pérdida de valor temporal domina y la prima tiende a cero. No hay catalizadores relevantes de la compañía antes del vencimiento (los resultados se publican después).",
-      "technical_note": "Prima: dato no disponible (una cotización sin fecha muestra 0,01-0,03 de oferta y demanda). Subyacente en 35,80 $ (18-dic) frente al strike de 55 $: OTM un 53,6%, con 25 días al vencimiento (menos de 30: desgaste temporal acelerado).",
+      "key_headline": "Celsius cae un 4,9% hasta 34,06 $ con la debilidad del sector de bebidas y aleja aún más el strike de 55 $.",
+      "news_summary": "La caída acompañó a la del resto de bebidas y consumo básico, sin noticia propia identificada. Impacto probable: con el strike tan lejos y 24 días por delante, la prima tiende a cero salvo un movimiento extraordinario. Los resultados se esperan hacia el 25-feb (fecha estimada), después del vencimiento, así que no hay un catalizador de empresa conocido antes.",
+      "technical_note": "Prima: dato no disponible. Subyacente en 34,06 $ frente al strike de 55 $: OTM, necesita subir un 61,5% en 24 días. Quedan menos de 30 días: la pérdida de valor temporal es máxima.",
       "next_catalyst": {
         "date": "2027-01-15",
         "label": "Vencimiento de la opción"
@@ -419,15 +449,15 @@
     {
       "ticker": "DPZ",
       "name": "Domino's Pizza",
-      "price": 368.28,
-      "prev_close": 361.44,
-      "change_pct": 1.89,
-      "direction": "up",
+      "price": 365.79,
+      "prev_close": 368.28,
+      "change_pct": -0.68,
+      "direction": "down",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "Domino's sube un 1,9% hasta 368 $ y consolida una ganancia de cerca del 20% sobre el precio de entrada.",
-      "news_summary": "No hay noticias relevantes de la compañía; el valor actúa como consumo defensivo con poder de fijación de precios. El dividendo trimestral de 1,99 $ (fecha de registro: 15-dic) se paga el 30-dic. Impacto probable: la rotación hacia valores defensivos con rendimientos altos lo sostiene; un dato fuerte de consumo el 22-dic también lo favorece.",
-      "technical_note": "Cerró en 368,28 $ frente a la entrada de 306,75 $, en tendencia alcista de HH/HL desde los 360 $. Soporte en 360 $ y resistencia en 374 $; el máximo anual está en 425 $.",
+      "key_headline": "Domino's cede un 0,7% hasta 365,79 $; un vehículo inversor comunica la venta de 10.000 acciones.",
+      "news_summary": "PIMARJ 2004 LLC presentó un formulario 144 para vender 10.000 acciones (unos 3,66 M$), un importe pequeño para la compañía; impacto probable: limitado. La mejora de Baird de noviembre, por las perspectivas de ventas comparables, sigue de fondo. La confianza del consumidor de hoy y el dividendo del 30-dic (1,99 $) son las próximas referencias.",
+      "technical_note": "Cerró en 365,79 $, muy por encima de la entrada (306,75 $), con la tendencia alcista intacta. Soporte en 360 $ y resistencia en 374 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Pago del dividendo trimestral (1,99 $)"
@@ -436,15 +466,15 @@
     {
       "ticker": "HOOD",
       "name": "Robinhood Markets",
-      "price": 73.14,
-      "prev_close": 72.43,
-      "change_pct": 0.98,
+      "price": 75.05,
+      "prev_close": 73.14,
+      "change_pct": 2.61,
       "direction": "up",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Robinhood sube un 1% hasta 73,14 $ y cotiza en 74,4 $ fuera de hora, cerca del precio de entrada.",
-      "news_summary": "La compañía ha solicitado una licencia de banco fiduciario nacional en EE.UU. y rebota desde los mínimos de noviembre. El sentimiento cripto es muy débil (bitcoin en 45.900 $, miedo extremo en 14), lo que pesa sobre los ingresos por cripto. Impacto probable: el rebote del Nasdaq ayuda, y un PCE moderado el 23-dic favorecería la posición.",
-      "technical_note": "Cerró en 73,14 $ frente a la entrada de 73,91 $. Resistencia en 74-75 $ y soporte en 70,8 $ (mínimo del día); el mínimo de 52 semanas está en 61,26 $.",
+      "key_headline": "Robinhood sube un 2,6% hasta 75,05 $ y supera el precio de entrada, pese a la debilidad de las criptomonedas.",
+      "news_summary": "El valor acompañó la cuarta subida seguida de Wall Street; un directivo vendió 1.214 acciones, operación poco relevante. Impacto probable hoy: el bitcoin por debajo de 45.000 $ y la caída premarket de la tecnología pesan sobre el volumen y el sentimiento. Un PCE moderado mañana favorecería la posición; uno alto la perjudicaría.",
+      "technical_note": "Cerró en 75,05 $ (rango 72,75-75,83 $), por encima de la entrada (73,91 $). Resistencia en 75,8 $ y soporte en 72,75 $; el mínimo de 52 semanas está en 61,26 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "PCE de EE.UU. (noviembre)"
@@ -453,15 +483,15 @@
     {
       "ticker": "KNX",
       "name": "Knight-Swift Transportation",
-      "price": 58.51,
+      "price": null,
       "prev_close": null,
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "bearish",
-      "key_headline": "Knight-Swift sigue presionada: cae un 9,8% en un mes y cotiza cerca de su valor razonable estimado (58,66 $).",
-      "news_summary": "No hay noticias específicas; el transporte por carretera sufre la debilidad del mercado de fletes y el gasóleo caro por el petróleo a 81 $. Impacto probable: el repunte del crudo por Oriente Medio encarece costes; unos bienes duraderos y un PIB sólidos el 23-dic darían alivio.",
-      "technical_note": "Último cierre verificado: 58,51 $ (sin cierre anterior confirmado), por debajo de la entrada (61,31 $). Tendencia bajista de LH/LL, con soporte en 57,4 $ (14-dic) y resistencia en 61,6 $.",
+      "bias": "neutral",
+      "key_headline": "Knight-Swift pagó el lunes su dividendo trimestral de 0,20 $, sin otras noticias relevantes de la compañía.",
+      "news_summary": "El factor dominante es el ciclo de fletes y el coste del gasóleo, con el WTI por encima de 81 $. El BPA ajustado del 3T subió a 0,83 $ desde 0,32 $, señal de recuperación del sector. Impacto probable: un PIB y unos bienes duraderos sólidos mañana favorecerían la posición; más subidas del crudo la perjudicarían.",
+      "technical_note": "Cotización actual: dato no disponible (último cierre localizado: 58,51 $ el 18-dic), por debajo de la entrada (61,31 $). Soporte en 57,4 $ y resistencia en 61,6 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "Bienes duraderos y PIB 3T de EE.UU."
@@ -476,9 +506,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "Karman sube cerca de un 4% hasta 37,30 $ (18-dic) tras una cartera récord de 1.700 M$ y un acuerdo de 300 M$ con L3Harris.",
-      "news_summary": "El 9-dic subió un 11% con los resultados y la previsión elevada, y el 10-dic firmó el acuerdo con L3Harris para toberas de motores de cohete. Impacto probable: el impulso del subyacente favorece la CALL comprada, que está en el dinero, con margen temporal suficiente. Próximo catalizador: los resultados del 4T, previstos para el 24-mar-2027, antes del vencimiento.",
-      "technical_note": "Prima: dato no disponible. Subyacente en 37,30 $ (intradía del 18-dic) frente al strike de 30 $: ITM un 24%, con 178 días al vencimiento. Soporte en 34 $ y resistencia en 39-40 $.",
+      "key_headline": "Karman sube cerca de un 8% hasta 41,50 $ tras anunciar cuatro acuerdos a largo plazo por unos 950 M$.",
+      "news_summary": "Los acuerdos firmados en 2026 incluyen 300 M$ con L3Harris, 250 M$ en espacio y lanzadores, 218 M$ con Lockheed Martin para THAAD y uno nuevo de 180 M$. Impacto probable: positivo para la CALL comprada, que gana valor intrínseco y conserva plazo. Los resultados del 4T, previstos para el 24-mar-2027, llegan antes del vencimiento.",
+      "technical_note": "Prima: dato no disponible. Subyacente en 41,50 $ frente al strike de 30 $: ITM, un 38,3% por encima, con 177 días al vencimiento. Soporte en 38,4 $ (cierre previo); resistencia en la zona de 41,5-42 $.",
       "next_catalyst": {
         "date": "2027-03-24",
         "label": "Resultados 4T 2026 de Karman"
@@ -493,26 +523,26 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Landstar se mantiene en 146-160 $ tras la mejora de Jefferies a compra (precio objetivo 190 $) y la subida del 14% del dividendo.",
-      "news_summary": "El 8-dic elevó el dividendo a 0,50 $ y amplió la recompra a 3 millones de acciones. El sector de fletes sigue débil y el consenso es mayoritariamente de mantener (5 compras, 9 mantener, 1 venta). Impacto probable: el soporte de la recompra se ve contrarrestado por el ciclo de transporte; el próximo catalizador son los resultados del 27-ene.",
-      "technical_note": "Dato no disponible para la cotización actual (último dato verificado: 146,17 $ el 17-dic). La entrada está en 145,34 $, con soporte en 145 $ y resistencia en 152-160 $.",
+      "key_headline": "Landstar llega a la semana navideña en torno a su precio de entrada y sin noticias propias recientes.",
+      "news_summary": "El factor dominante es la demanda de transporte por carretera; Landstar acumula una subida cercana al 10% desde sus últimos resultados, según Zacks. Impacto probable: unos bienes duraderos y un PIB sólidos mañana apoyarían los volúmenes; un dato débil los perjudicaría. Los próximos resultados están previstos para el 27-ene.",
+      "technical_note": "Cotización actual: dato no disponible (último cierre localizado: 145,32 $ el 18-dic, -0,58%), prácticamente en la entrada (145,34 $). Soporte en 145 $ y resistencia en 148-152 $.",
       "next_catalyst": {
-        "date": "2027-01-27",
-        "label": "Resultados 4T 2026 de Landstar"
+        "date": "2026-12-23",
+        "label": "Bienes duraderos y PIB 3T de EE.UU."
       }
     },
     {
       "ticker": "LULU",
       "name": "Lululemon Athletica",
-      "price": 90.66,
-      "prev_close": 92.37,
-      "change_pct": -1.85,
+      "price": 89.94,
+      "prev_close": 90.66,
+      "change_pct": -0.79,
       "direction": "down",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "Lululemon cae un 1,85% hasta 90,66 $; su nuevo consejero delegado califica 2027 de «año de reajuste».",
-      "news_summary": "Los resultados del 8-dic mostraron ingresos -9% y ventas comparables -19% en América, con una guía del 4T de -14% a -17%. La recompra de 1.000 M$ aporta soporte. Impacto probable: el sesgo sigue bajista mientras no haya señales de estabilización; la confianza del consumidor del 22-dic es el próximo dato relevante.",
-      "technical_note": "Cerró en 90,66 $, por debajo de la entrada (97,98 $) y cerca del mínimo de 52 semanas (87,81 $), que es el soporte clave. La resistencia está en 92,4 $; pierde un 56% en el año.",
+      "key_headline": "Lululemon cede un 0,8% hasta 89,94 $, en niveles no vistos desde 2018, mientras se suman demandas colectivas.",
+      "news_summary": "Varios bufetes recordaron el lunes los plazos de demandas de accionistas por la caída del 17% posterior a sus anuncios sobre el crecimiento. Impacto probable: presión sobre el sentimiento más que sobre el negocio, cuyo problema de fondo es la debilidad en América. Una confianza del consumidor por encima de 101,5 hoy daría alivio; una lectura débil lo perjudicaría.",
+      "technical_note": "Cerró en 89,94 $ (rango 88,40-90,97 $), por debajo de la entrada (97,98 $). Soporte clave en 87,81 $ (mínimo de 52 semanas) y resistencia en 91-92,4 $.",
       "next_catalyst": {
         "date": "2026-12-22",
         "label": "Confianza del consumidor Conference Board"
@@ -521,15 +551,15 @@
     {
       "ticker": "NOW",
       "name": "ServiceNow",
-      "price": 79.49,
-      "prev_close": 79.14,
-      "change_pct": 0.44,
-      "direction": "up",
+      "price": 78.59,
+      "prev_close": 79.49,
+      "change_pct": -1.13,
+      "direction": "down",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "ServiceNow sufre un recorte del precio objetivo de Wells Fargo (de 175 $ a 150 $) y una demanda colectiva de accionistas.",
-      "news_summary": "La demanda alega declaraciones engañosas sobre la demanda y el calendario de renovaciones, en plena venta generalizada del software por miedo a la IA. Rebota un 5% desde el mínimo de cierre de 75,55 $. Impacto probable: la presión sigue mientras dure la rotación fuera del software; un PCE moderado aliviaría las valoraciones de crecimiento.",
-      "technical_note": "Cerró en 79,49 $, muy por debajo de la entrada (129,53 $). Soporte en 74,24 $ (mínimo de 52 semanas, 16-dic) y resistencia en 80,7-84,5 $.",
+      "key_headline": "ServiceNow cae un 1,1% hasta 78,59 $ tras una nueva serie de recortes de precio objetivo.",
+      "news_summary": "Wells Fargo bajó su objetivo de 175 $ a 150 $ y Morgan Stanley de 160 $ a 110 $, ambos con sobreponderar; KeyCorp lo dejó en 70 $ con infraponderar. El miedo al impacto de la IA en el software y los tipos altos siguen presionando la valoración. Impacto probable: un PCE moderado mañana aliviaría al valor; uno alto lo perjudicaría.",
+      "technical_note": "Cerró en 78,59 $ tras perder los 81,72 $ del máximo del día; la entrada está en 129,53 $. Soporte en 74,24 $ (mínimo de 52 semanas) y resistencia en 81,7 $; la media de 50 sesiones está en 106,72 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "PCE de EE.UU. (noviembre)"
@@ -543,10 +573,10 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "NVIDIA sube un 2,5% hasta 141,22 $ (tercera sesión al alza), pero sigue un 42% por debajo de su máximo de 52 semanas.",
-      "news_summary": "El subyacente rebota con el sector de semiconductores y el tono positivo de Asia (TSMC +3,5%), aunque la cautela de Micron enfrió el rally. Impacto probable: el rebote ayuda a la CALL comprada, pero la distancia al strike exige una subida superior al 40% en menos de tres meses. Hay dos catalizadores antes del vencimiento: el PCE del 23-dic y los resultados de finales de febrero (fecha no confirmada).",
-      "technical_note": "Prima: dato no disponible. Subyacente en 141,22 $ frente al strike de 200 $: OTM un 41,6%, con 88 días al vencimiento. Resistencia en 145 $ y soporte en 134,6 $.",
+      "bias": "bearish",
+      "key_headline": "NVIDIA cae cerca de un 5% en premarket, hasta unos 134 $, tras aprobar el Congreso restricciones a la venta de chips a China.",
+      "news_summary": "La Cámara votó 331-0 a favor de una ley que bloquearía la venta de chips Blackwell a China y somete los H200 a más control; falta la decisión de Trump. Impacto probable: negativo para la CALL comprada, aunque la previsión del 4T de NVIDIA ya excluye los ingresos por chips de IA en China. Un veto daría alivio; la firma o las represalias de Pekín lo perjudicarían. Los resultados de febrero (fecha sin confirmar) caen antes del vencimiento.",
+      "technical_note": "Prima: dato no disponible. Subyacente en 141,44 $ al cierre del lunes frente al strike de 200 $: OTM, necesita subir un 41,4% (cerca del 49% desde 134 $), con 87 días al vencimiento. Soporte en 134 $ y resistencia en 145,9 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "PCE de EE.UU. (noviembre)"
@@ -555,15 +585,15 @@
     {
       "ticker": "PEP",
       "name": "PepsiCo",
-      "price": 139.37,
-      "prev_close": 136.47,
-      "change_pct": 2.13,
-      "direction": "up",
+      "price": 136.83,
+      "prev_close": 139.37,
+      "change_pct": -1.82,
+      "direction": "down",
       "position_status": "open",
-      "bias": "bullish",
-      "key_headline": "PepsiCo sube un 2,1% hasta 139,37 $ después de que BofA eleve su precio objetivo de 145 $ a 153 $.",
-      "news_summary": "La mejora de BofA se suma a la rotación hacia consumo básico. Impacto probable: favorece la posición, que ya está en ganancias, aunque unos rendimientos cercanos al 5% limitan la revalorización de los valores con dividendo. El próximo catalizador macro es el PCE del 23-dic.",
-      "technical_note": "Cerró en 139,37 $ frente a la entrada de 134,98 $, en el tramo bajo del rango de 52 semanas (123-171 $). La resistencia está en 141,6 $ y el soporte en 137 $.",
+      "bias": "neutral",
+      "key_headline": "PepsiCo cae un 1,8% hasta 136,83 $ y devuelve casi toda la subida del viernes, con el consumo básico débil.",
+      "news_summary": "No se ha identificado una noticia propia; la caída coincide con descensos en bebidas y consumo básico. Las opiniones de analistas están divididas: Piper Sandler rebajó a neutral con objetivo de 134 $ y BofA elevó el suyo a 153 $. Impacto probable: el 10 años por encima del 5% resta atractivo al dividendo; un PCE moderado mañana favorecería la posición.",
+      "technical_note": "Cerró en 136,83 $, todavía por encima de la entrada (134,98 $). Soporte en 136,5 $ y 135 $; resistencia en 139,4 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "PCE de EE.UU. (noviembre)"
@@ -578,9 +608,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "La plata se mantiene plana en 42,66 $/oz y pierde un 40% en el año ante una Fed que endurece su política.",
-      "news_summary": "Con la subida de enero descontada en torno al 84%, el dólar cerca de máximos de 21 meses y el 10 años en el 5%, los tipos reales presionan los metales. El ratio oro/plata está en 85,4. Impacto probable: el sesgo es negativo mientras el PCE subyacente no baje del 3,3% el 23-dic; un dato blando la favorecería.",
-      "technical_note": "Dato no disponible para la cotización del ETC. La plata spot está en 42,66-42,92 $ (cierre previo: 43,29 $), con soporte en 40,93 $ (mínimo de 52 semanas) y resistencia en 43,3 $. La entrada es 47,03.",
+      "key_headline": "La plata cae a unos 41,5-41,7 $/oz, tercera sesión a la baja, con el 10 años de EE.UU. por encima del 5%.",
+      "news_summary": "Los rendimientos reales altos, un dólar cerca de máximos de 21 meses y la subida de la Fed en enero descontada al 82,7% presionan a los metales. El ratio oro/plata sube a cerca de 86. Impacto probable: negativo para el ETC; un PCE subyacente por debajo del 3,3% mañana lo favorecería y uno superior acercaría la plata a sus mínimos anuales.",
+      "technical_note": "Cotización actual del ETC: dato no disponible (último cierre localizado: 38,71 el 18-dic), por debajo de la entrada (47,03). En la plata, soporte en 40,93 $ (mínimo de 52 semanas) y resistencia en 42-43 $.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "PCE de EE.UU. (noviembre)"
@@ -594,10 +624,10 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "bullish",
-      "key_headline": "El Nasdaq 100 sube un 1,53% el viernes y apunta a +0,5% hoy, en el día en que entra en vigor su reajuste anual.",
-      "news_summary": "La tecnología sale de la corrección gracias a los semis y a la IA, aunque el sector tecnológico del S&P sigue en mercado bajista y la Fed apunta a subir tipos en enero. Impacto probable: x3 del movimiento diario, favorable a corto plazo, con desgaste por el reajuste diario si el NDX vuelve a lateralizar. El catalizador es el PCE del 23-dic.",
-      "technical_note": "Dato no disponible para la cotización del ETP. NDX en 27.826,76 (cierre del viernes), con soporte en 27.406 y resistencia en 28.600; el máximo histórico es 31.224.",
+      "bias": "bearish",
+      "key_headline": "Los futuros del Nasdaq 100 caen en torno a un 1,1% por la ley de chips, con NVIDIA cerca de -5% en premarket.",
+      "news_summary": "El índice subió solo un 0,26% el lunes y cerró lejos de sus máximos del día. Impacto probable: una caída del 1,1% supondría cerca de un -3,3% en el producto antes de costes y divisa, y las sesiones de ida y vuelta aumentan el desgaste del reajuste diario. Un PCE moderado mañana o un veto de Trump lo favorecerían; un PCE alto lo perjudicaría.",
+      "technical_note": "Cotización del ETP: dato no disponible. El Nasdaq 100 cerró en 27.897,92, con soporte en 27.406 y resistencia en 28.040. La entrada está en 256,28.",
       "next_catalyst": {
         "date": "2026-12-23",
         "label": "PCE de EE.UU. (noviembre)"
@@ -606,15 +636,15 @@
     {
       "ticker": "UBER",
       "name": "Uber Technologies",
-      "price": 59.83,
-      "prev_close": 58.93,
-      "change_pct": 1.53,
+      "price": 60.42,
+      "prev_close": 59.83,
+      "change_pct": 0.99,
       "direction": "up",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "Uber rebota un 1,5% hasta 59,83 $, pero cae un 13% en un mes por el miedo a la competencia de los robotaxis.",
-      "news_summary": "Wells Fargo lo rebajó a mantener y Ackman prepara una réplica a la tesis bajista. El consenso sigue en compra, con un precio objetivo medio de 95 $. Impacto probable: el sentimiento sigue negativo mientras persista el debate sobre la conducción autónoma; la confianza del consumidor (22-dic) y el PCE (23-dic) marcan el tono.",
-      "technical_note": "Cerró en 59,83 $, por debajo de la entrada (69,48 $) y cerca del mínimo de 52 semanas (56,13 $), que es el soporte clave. La resistencia está en 60,2 $ y luego en 63-65 $.",
+      "key_headline": "Uber sube un 1% hasta 60,42 $ pese a que Truist recorta su precio objetivo de 112 $ a 94 $ por los robotaxis.",
+      "news_summary": "Truist mantiene la recomendación de compra, pero cita la expansión de Waymo y Tesla; es el tercer recorte en diez días. Wells Fargo calcula que ambas pasarían del 2% al 13% del mercado de EE.UU. en 2028. Impacto probable: el rebote es frágil mientras siga el debate; la confianza del consumidor de hoy marca el tono a corto plazo.",
+      "technical_note": "Cerró en 60,42 $, por debajo de la entrada (69,48 $). Resistencia en 63-65 $ y soporte en 58,9 $ y 56,13 $ (mínimo de 52 semanas).",
       "next_catalyst": {
         "date": "2026-12-22",
         "label": "Confianza del consumidor Conference Board"
@@ -629,9 +659,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Vital Farms cotiza en torno a 9 $, pierde un 71% en el año y no tiene noticias corporativas en diciembre.",
-      "news_summary": "No hay noticias específicas en las últimas 24-72 h; el valor depende del consumo premium de alimentación y del coste de los insumos. El factor dominante es el sentimiento sobre pequeñas compañías de consumo. Impacto probable: neutral; la confianza del consumidor del 22-dic es el próximo dato relevante.",
-      "technical_note": "Dato no disponible para la cotización actual (último dato verificado: 9,10 $ el 15-dic). La entrada está en 8,30 $, con soporte en 7,95 $ (mínimo de 52 semanas) y resistencia en 10 $.",
+      "key_headline": "Los precios mayoristas del huevo siguen bajando en EE.UU. (cerca de un 12% en cuatro semanas en Nueva York).",
+      "news_summary": "No se han encontrado noticias propias de la compañía. Impacto probable: el huevo convencional más barato amplía la diferencia con el producto premium de Vital Farms y puede frenar volúmenes, un factor ligeramente negativo. La confianza del consumidor de hoy es la próxima referencia: una lectura fuerte favorecería el consumo premium.",
+      "technical_note": "Cotización actual: dato no disponible (último cierre localizado: 9,06 $ el 16-dic). La entrada está en 8,30 $; soporte en 7,95 $ (mínimo de 52 semanas) y resistencia en 9,6-10 $.",
       "next_catalyst": {
         "date": "2026-12-22",
         "label": "Confianza del consumidor Conference Board"
