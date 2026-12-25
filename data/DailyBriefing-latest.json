@@ -1,63 +1,65 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T12:11:04Z",
-    "trading_date": "2026-12-24",
+    "generated_at": "2026-12-25T12:10:55Z",
+    "trading_date": "2026-12-25",
     "schema_version": "2.1",
     "horizon": "intraday_swing",
     "analyst": "PKA Equipo · Morning Note",
     "sources_verified": [
       "Yahoo Finance",
+      "Investing.com",
       "CNBC",
       "Nasdaq.com",
-      "Investing.com",
-      "FXStreet",
-      "FX Empire",
-      "Reuters (vía terceros)",
-      "MarketScreener",
-      "Morningstar",
-      "Babypips",
-      "Benzinga",
+      "CME Group",
       "Trading Economics",
-      "ad-hoc-news.de",
-      "The Standard (HK)",
-      "Longbridge"
+      "The National",
+      "Morningstar",
+      "MarketScreener",
+      "StockAnalysis",
+      "Benzinga",
+      "Axios",
+      "Al Jazeera",
+      "AFP (vía France 24)",
+      "Longbridge",
+      "Cryptoticker",
+      "DAT"
     ],
     "data_quality": "partial"
   },
   "market_summary": {
-    "headline": "La tregua con China y los chips llevan al S&P 500 a máximos de tres semanas en una Nochebuena a medio gas",
+    "headline": "Mercados cerrados por Navidad: S&P 500 en máximos desde noviembre y Trump dispuesto a firmar la ley de chips",
     "sentiment": "risk_on",
     "sentiment_score": 0.35,
-    "key_theme": "La prórroga de la tregua comercial hasta julio pesa más que un PCE subyacente del 3,4%, máximo de tres años, y un 10 años en el 5,02%."
+    "key_theme": "Trump descarta vetar la ley que limita la venta de chips de IA a China y Pekín promete represalias, con las bolsas cerradas hasta el lunes."
   },
   "assets": [
     {
       "id": "spx",
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "price": 7378.44,
-      "prev_close": 7318.07,
-      "change_pct": 0.82,
+      "price": 7430.93,
+      "prev_close": 7378.44,
+      "change_pct": 0.71,
       "direction": "up",
-      "level_key_support": 7318,
-      "level_key_resistance": 7405,
+      "level_key_support": 7378,
+      "level_key_resistance": 7500,
       "bias": "bullish",
-      "signal": "continuation",
-      "note": "Precio de cierre del miércoles (7.378,44, +0,82%), el más alto desde el 3 de diciembre y con todos los sectores en positivo; los futuros suben hoy en torno a un 0,2-0,3%. Soporte en 7.318 y 7.300; resistencia en 7.400-7.405, techo del balance de diciembre. Wall Street cierra a las 19:00 CET: una ruptura con tan poco volumen necesita confirmación el lunes."
+      "signal": "breakout",
+      "note": "Mercado cerrado hoy: precio de cierre del jueves (7.430,93, +0,71%), el más alto desde el 13 de noviembre, con rango 7.393,87-7.436,59. Supera el techo del balance de diciembre (7.405), aunque en media sesión y con poco volumen. El lunes, aguantar 7.394-7.405 confirmaría la ruptura; perder 7.378 la pondría en duda."
     },
     {
       "id": "ndx",
       "name": "Nasdaq 100",
       "ticker": "^NDX",
-      "price": 27865.04,
-      "prev_close": 27528.26,
-      "change_pct": 1.22,
+      "price": 28003.51,
+      "prev_close": 27865.04,
+      "change_pct": 0.5,
       "direction": "up",
-      "level_key_support": 27414,
-      "level_key_resistance": 27898,
-      "bias": "neutral",
+      "level_key_support": 27865,
+      "level_key_resistance": 28600,
+      "bias": "bullish",
       "signal": "wait",
-      "note": "Precio de cierre del miércoles (27.865,04, +1,22%), con mínimo en 27.413,82 y máximo en 27.879,91; recupera casi toda la caída del martes. Los futuros suben entre un 0,2% y un 0,4%. Superar 27.898 con aceptación abriría 28.600; perder 27.414 devolvería el foco a 27.290."
+      "note": "Mercado cerrado hoy: precio de cierre del jueves (28.003,51, +0,50%), con rango 27.938,34-28.118,45. Supera la resistencia de 27.898, pero cerró lejos de máximos: los chips cedieron al conocerse que Trump firmará la ley de exportación. Vigilar 27.865-27.898 como soporte; por encima de 28.118 el objetivo es 28.600."
     },
     {
       "id": "dax",
@@ -71,21 +73,21 @@
       "level_key_resistance": 26420,
       "bias": "bullish",
       "signal": "breakout",
-      "note": "Xetra no abre hoy: precio de cierre del miércoles (26.305,62, +1,41%), con 39 de 40 valores al alza y máximo en 26.419,69. El cierre por encima de 26.000 confirma la ruptura, a unos 700 puntos del récord de 27.001,67. Reabre el lunes 28; 26.000 pasa a ser el soporte clave."
+      "note": "Xetra no abrió el jueves ni abre hoy: el último cierre sigue siendo el del miércoles (26.305,62, +1,41%). El lunes tendrá que recoger de golpe la subida de Wall Street y el anuncio sobre la ley de chips, con riesgo de hueco. Soporte en 26.000; resistencia en 26.420 y en el récord de 27.001,67."
     },
     {
       "id": "eurusd",
       "name": "EUR/USD",
       "ticker": "EURUSD=X",
-      "price": 1.0676,
-      "prev_close": 1.0678,
-      "change_pct": -0.02,
-      "direction": "flat",
+      "price": 1.0691,
+      "prev_close": 1.0677,
+      "change_pct": 0.13,
+      "direction": "up",
       "level_key_support": 1.0656,
-      "level_key_resistance": 1.0694,
+      "level_key_resistance": 1.0708,
       "bias": "bearish",
       "signal": "wait",
-      "note": "Casi plano entre 1,0670 y 1,0680 según la fuente, tras ceder un 0,2% el miércoles con el PCE subyacente en el 3,4%. Soporte en 1,0656-1,0663 (mínimos de 21 meses) y resistencia en 1,0694 y 1,0734. Liquidez navideña muy baja: poco valor en operar rupturas."
+      "note": "Última referencia del jueves (1,0691, +0,13%); no se ha localizado cotización verificada de hoy y las fuentes varían entre 1,0687 y 1,0695. Rebota dentro del rango 1,0656-1,0708, con 1,0700 como techo inmediato. Superar 1,0708 debilitaría el sesgo bajista; con liquidez navideña no conviene perseguir rupturas."
     },
     {
       "id": "dxy",
@@ -99,91 +101,82 @@
       "level_key_resistance": 106.66,
       "bias": "bullish",
       "signal": "wait",
-      "note": "Cede ligeramente hasta 106,29 tras cerrar el miércoles en 106,35 (+0,2%). Consolida bajo el máximo de 21 meses (106,65), con una subida de la Fed en enero descontada en torno al 85%. Superar 106,66 reactivaría la tendencia; perder 106,00 abriría una corrección."
+      "note": "Última referencia del jueves (106,29); las fuentes discrepan, con un cierre alternativo de 106,06. Consolida bajo el máximo de 21 meses (106,65), con una subida de la Fed en enero descontada en torno al 86%. Perder 106,00 abriría una corrección; superar 106,66 reactivaría la tendencia."
     },
     {
       "id": "gold",
       "name": "Oro (XAU/USD)",
       "ticker": "GC=F",
-      "price": 3656.22,
+      "price": 3638.64,
       "prev_close": 3621.0,
-      "change_pct": 0.97,
+      "change_pct": 0.49,
       "direction": "up",
       "level_key_support": 3600,
       "level_key_resistance": 3685,
       "bias": "neutral",
       "signal": "wait",
-      "note": "Precio spot: rebota cerca de un 1% hasta la zona de 3.656 $, por la pausa del dólar; la referencia previa (unos 3.621 $) es aproximada, deducida de la variación publicada. Supera 3.635 $ y alivia la presión bajista, pero 3.685 $ es el nivel que la invalidaría. Soporte en 3.600 $ y 3.567 $ (mínimo del martes)."
+      "note": "Precio spot de cierre del jueves (3.638,64 $); la referencia previa de 3.621 $ es aproximada. El futuro de febrero liquidó en 3.646,70 $ (+0,8%), según una sola fuente, y hoy no cotiza. El rebote se frenó antes de 3.685 $, el nivel que anularía la presión bajista; soporte en 3.600 $ y 3.567 $."
     },
     {
       "id": "wti",
       "name": "Petróleo WTI",
       "ticker": "CL=F",
-      "price": 80.81,
+      "price": 80.93,
       "prev_close": 81.29,
-      "change_pct": -0.59,
+      "change_pct": -0.44,
       "direction": "down",
       "level_key_support": 80.0,
       "level_key_resistance": 82.5,
       "bias": "bearish",
       "signal": "reversal",
-      "note": "El contrato de febrero cede hasta la zona de 80,6-80,9 $ tras liquidar el miércoles en 81,29 $ (-3,6%), después de que Trump descartara ataques inmediatos a Irán y la EIA mostrara un aumento de 828.000 barriles. La pérdida de 82,5 $ convierte la ruptura del martes en fallida. Soporte en 80 $ y 77 $; recuperar 82,5 $ anularía el sesgo."
+      "note": "Hoy no cotiza: el contrato de febrero liquidó el jueves en 80,93 $ (-0,44%), casi plano en la semana. Sigue por debajo de 82,5 $, lo que mantiene como fallida la ruptura del martes. Soporte en 80 $ y 77 $; los ataques a petroleros pueden provocar un hueco en la reapertura."
     },
     {
       "id": "btc",
       "name": "Bitcoin",
       "ticker": "BTC-USD",
-      "price": 47539.0,
-      "prev_close": 47068.0,
-      "change_pct": 1.0,
+      "price": 50300.0,
+      "prev_close": 48270.0,
+      "change_pct": 4.21,
       "direction": "up",
-      "level_key_support": 46150,
-      "level_key_resistance": 49250,
-      "bias": "neutral",
-      "signal": "wait",
-      "note": "Lectura de 47.539 $ a las 05:52 UTC (+1,0% en 24 horas); otras fuentes de hoy dan entre 47.100 y 47.500 $. La referencia previa es la de 24 horas antes, no un cierre oficial. Rango reciente 46.150-47.540 $, con resistencia en 49.250 $; el viernes a las 09:00 CET vencen opciones en Deribit por unos 9.800 M$."
+      "level_key_support": 48080,
+      "level_key_resistance": 52000,
+      "bias": "bullish",
+      "signal": "momentum",
+      "note": "Recupera los 50.000 $ (unos 50.300 $ en torno a las 08:00 UTC, algo más de un 4% en 24 horas), máximo de unas dos semanas; la referencia previa es aproximada, no un cierre oficial. Rango reciente 48.077-50.399 $, con cierres de cortos por 343 M$ y entradas de 281,7 M$ en los ETF el jueves. Supera 49.250 $, que pasa a soporte intermedio; el volumen festivo resta fiabilidad."
     }
   ],
   "macro_calendar": [
     {
-      "date": "2026-12-24",
-      "days_ahead": 0,
-      "time_cet": "19:00",
-      "event": "Cierre anticipado de Wall Street (13:00 ET); Xetra cerrado",
-      "importance": "medium",
-      "previous": "-",
-      "expected": "-"
-    },
-    {
       "date": "2026-12-25",
-      "days_ahead": 1,
+      "days_ahead": 0,
       "time_cet": "00:00",
-      "event": "Navidad: mercados de EE.UU. y Europa cerrados",
+      "event": "Navidad: mercados de EE.UU., Europa y Hong Kong cerrados",
       "importance": "low",
       "previous": "-",
       "expected": "-"
     },
     {
       "date": "2026-12-25",
-      "days_ahead": 1,
+      "days_ahead": 0,
       "time_cet": "09:00",
-      "event": "Vencimiento mensual de opciones de bitcoin en Deribit",
+      "event": "Vencimiento de opciones de bitcoin en Deribit (ya producido)",
       "importance": "medium",
       "previous": "-",
-      "expected": "unos 9.800 M$"
+      "expected": "unos 9.600 M$"
     },
     {
       "date": "2026-12-28",
-      "days_ahead": 4,
-      "time_cet": "14:30",
-      "event": "EE.UU.: balanza comercial de bienes, avance (nov)",
-      "importance": "low",
-      "previous": "-149.500 M$",
-      "expected": "n/d"
+      "days_ahead": 3,
+      "time_cet": "15:30",
+      "event": "Reapertura de Wall Street tras Navidad; vuelve a abrir Xetra",
+      "importance": "medium",
+      "previous": "-",
+      "expected": "-"
     },
     {
       "date": "2026-12-29",
-      "days_ahead": 5,
+      "days_ahead": 4,
       "time_cet": "15:00",
       "event": "EE.UU.: precios de vivienda Case-Shiller (oct)",
       "importance": "low",
@@ -192,16 +185,16 @@
     },
     {
       "date": "2026-12-30",
-      "days_ahead": 6,
+      "days_ahead": 5,
       "time_cet": "15:45",
-      "event": "EE.UU.: PMI de Chicago (dic); algún calendario lo adelanta al día 28",
+      "event": "EE.UU.: PMI de Chicago (dic); algún calendario lo sitúa el 28 o el 31",
       "importance": "medium",
       "previous": "57,4",
       "expected": "n/d"
     },
     {
       "date": "2026-12-30",
-      "days_ahead": 6,
+      "days_ahead": 5,
       "time_cet": "20:00",
       "event": "EE.UU.: actas de la Fed (reunión del 8-9 de diciembre)",
       "importance": "high",
@@ -210,66 +203,84 @@
     },
     {
       "date": "2026-12-31",
-      "days_ahead": 7,
+      "days_ahead": 6,
       "time_cet": "02:30",
       "event": "China: PMI manufacturero oficial NBS (dic)",
       "importance": "high",
       "previous": "49,4",
       "expected": "50,9 según un calendario; consenso sin confirmar"
+    },
+    {
+      "date": "2026-12-31",
+      "days_ahead": 6,
+      "time_cet": "14:30",
+      "event": "EE.UU.: peticiones semanales de desempleo",
+      "importance": "medium",
+      "previous": "181.000",
+      "expected": "n/d"
+    },
+    {
+      "date": "2027-01-01",
+      "days_ahead": 7,
+      "time_cet": "00:00",
+      "event": "Año Nuevo: mercados cerrados; fecha límite para la ley de chips",
+      "importance": "medium",
+      "previous": "-",
+      "expected": "Trump ha dicho que firmará"
     }
   ],
   "swing_bias_table": {
     "bullish": [
       "spx",
+      "ndx",
       "dax",
-      "dxy"
+      "dxy",
+      "btc"
     ],
     "bearish": [
       "eurusd",
       "wti"
     ],
     "neutral": [
-      "ndx",
-      "gold",
-      "btc"
+      "gold"
     ]
   },
   "risk_section": {
-    "visible": "Media sesión en Wall Street (cierre a las 19:00 CET) con Europa casi parada: la falta de liquidez puede exagerar cualquier movimiento. El S&P 500 llega justo a la resistencia de 7.400-7.405.",
-    "hidden": "La bolsa sube con el PCE subyacente en el 3,4%, el 10 años en el 5,02% y los bienes duraderos cayendo un 1,6%: una combinación de inflación y menor inversión que no parece descontada. Además, Trump debe decidir sobre la ley de chips antes del 1 de enero, con los mercados cerrados o a medio gas.",
-    "scenario": "Si el S&P 500 es rechazado en 7.405 y pierde 7.318, volvería a 7.300 y 7.200. Si el Nasdaq 100 supera 27.898 con aceptación, el objetivo pasaría a 28.600.",
-    "signal": "Vigilar cualquier anuncio de firma o veto de la ley de chips y las actas de la Fed del día 30. También si el 10 años se mantiene por encima del 5% y si el WTI conserva los 80 $."
+    "visible": "La firma de la ley de chips y la respuesta de China pueden llegar con los mercados cerrados. El ajuste se concentraría en la apertura del lunes, sobre todo en semiconductores.",
+    "hidden": "Una represalia con tierras raras pondría en duda la tregua comercial que ha impulsado la subida de esta semana. Además, el 10 años sigue en el 5,03% y no parece pesar en las valoraciones.",
+    "scenario": "Si el S&P 500 vuelve por debajo de 7.378, la ruptura de la Nochebuena quedaría como fallida, con objetivo en 7.318 y 7.300. Si aguanta 7.405, el siguiente nivel es 7.500.",
+    "signal": "Vigilar la firma de la ley de chips, la reacción de Pekín y las actas de la Fed del miércoles 30. Un bitcoin por encima de 50.000 $ durante el fin de semana sería una pista del apetito por riesgo del lunes."
   },
   "hawk_system": {
-    "special_situation": "None",
+    "special_situation": "BOM_EOM",
     "consecutive_closes": {
-      "es": 1,
-      "nq": 1,
-      "cl": -1,
-      "gc": 1
+      "es": 2,
+      "nq": 2,
+      "cl": -2,
+      "gc": 2
     },
-    "system_readiness": "reduced_size",
-    "system_note": "Tamaño reducido como máximo: la condición diaria es dudosa en los cuatro instrumentos y la sesión es corta y sin volumen, así que quedarse fuera también es razonable. Los escenarios con más sentido son comprar retrocesos del ES hacia 7.318-7.340 (contado) y vender rebotes del crudo a 82,5 $; evitar rupturas. El ADR, el rango nocturno, el volumen relativo y las áreas de valor son estimaciones a partir de precios publicados, no lecturas de perfil de volumen: conviene contrastarlas en la plataforma.",
+    "system_readiness": "wait",
+    "system_note": "Hoy no se opera: los cuatro futuros están cerrados por Navidad y no hay sesión nocturna que leer. Plan para el lunes: comprar el ES si retrocede a 7.394-7.405 (contado) y responde, y vender rebotes del crudo hacia 82,5 $; cuidado con los flujos de fin de mes y de año. El ADR y las áreas de valor son estimaciones a partir de precios publicados, no lecturas de perfil de volumen: conviene contrastarlas en la plataforma.",
     "instruments": [
       {
         "id": "es",
         "name": "E-mini S&P 500 (ESH7)",
-        "daily_condition": "DB",
+        "daily_condition": "DIH",
         "daily_condition_clarity": "doubtful",
         "balance_zone_high": 7405,
         "balance_zone_low": 6893,
         "weekly_dva_condition": "imbalance_confluent",
         "price_vs_weekly_pva": "outside_pVA_above",
-        "overnight_context": "Futuros al alza en torno a un 0,2-0,3%, con el contrato cerca de 7.445, tras la prórroga de la tregua comercial con China. No se han localizado máximo y mínimo nocturnos verificados; el rango es estimado y los niveles de balance están en equivalente al contado.",
+        "overnight_context": "Sin sesión nocturna por el festivo. El jueves el contrato cerró en 7.490,25 (+48,75 puntos), con rango 7.440,25-7.499,50, a las puertas de 7.500; los niveles de balance están en equivalente al contado.",
         "adr_avg_points": 110,
-        "overnight_range_pct_adr": 20,
-        "remaining_adr_pct": 80,
+        "overnight_range_pct_adr": 0,
+        "remaining_adr_pct": 100,
         "rvol_premarket": "below_avg",
-        "setup_priority": "BPB_pVA",
+        "setup_priority": "wait",
         "active_red_flags": [
           "none"
         ],
-        "bias_note": "Sesgo alcista moderado: el precio está en el techo del balance diario y el valor semanal migra al alza. Mejor comprar un retroceso con respuesta en 7.318-7.340 (contado) que perseguir una ruptura de 7.405 en media sesión."
+        "bias_note": "Sesgo alcista: el contado sale por arriba del balance de diciembre y el valor semanal migra al alza. La ruptura llegó en media sesión, así que el lunes interesa comprar un retroceso aceptado a 7.394-7.405 (contado), no perseguir 7.500 en el futuro."
       },
       {
         "id": "nq",
@@ -278,18 +289,18 @@
         "daily_condition_clarity": "doubtful",
         "balance_zone_high": 28600,
         "balance_zone_low": 27290,
-        "weekly_dva_condition": "rotational_dissonance",
+        "weekly_dva_condition": "rotational_confluent",
         "price_vs_weekly_pva": "inside_pVA",
-        "overnight_context": "Futuros con subidas del 0,2-0,4%; Nvidia cede un 0,2% en premarket después de subir un 4,4% el miércoles. Sin gap relevante identificado; el rango nocturno es estimado.",
+        "overnight_context": "Sin sesión nocturna por el festivo. El jueves cerró en 28.272,50, con rango 28.057,75-28.389,50, y los chips cedieron parte de la subida tras anunciar Trump que firmará la ley.",
         "adr_avg_points": 480,
-        "overnight_range_pct_adr": 20,
-        "remaining_adr_pct": 80,
+        "overnight_range_pct_adr": 0,
+        "remaining_adr_pct": 100,
         "rvol_premarket": "below_avg",
         "setup_priority": "wait",
         "active_red_flags": [
           "none"
         ],
-        "bias_note": "Neutral con inclinación alcista: el rebote ha llegado a 27.880, justo bajo la resistencia de 27.898. La ley de chips sigue sin decidir, así que conviene esperar aceptación por encima de ese nivel."
+        "bias_note": "Inclinación alcista dentro del balance 27.290-28.600 (contado), tras cerrar por encima de 27.898. La posible respuesta de China a la ley de chips puede abrir un hueco el lunes: esperar a ver aceptación sobre 27.898."
       },
       {
         "id": "cl",
@@ -300,16 +311,16 @@
         "balance_zone_low": 77,
         "weekly_dva_condition": "rotational_dissonance",
         "price_vs_weekly_pva": "inside_pVA",
-        "overnight_context": "Sigue débil entre 80,6 y 80,95 $, sin recuperar los 81,29 $ de la liquidación del miércoles. Los ataques con drones a petroleros cerca de Basora mantienen algo de prima geopolítica.",
+        "overnight_context": "Sin negociación hoy. El jueves liquidó en 80,93 $ (-0,44%), casi plano en la semana, pese a los ataques a petroleros.",
         "adr_avg_points": 3.2,
-        "overnight_range_pct_adr": 25,
-        "remaining_adr_pct": 75,
+        "overnight_range_pct_adr": 0,
+        "remaining_adr_pct": 100,
         "rvol_premarket": "below_avg",
-        "setup_priority": "RPB_pVA",
+        "setup_priority": "wait",
         "active_red_flags": [
           "none"
         ],
-        "bias_note": "La ruptura del martes ha fallado y el precio vuelve al balance 77-82,5 $: sesgo bajista mientras no recupere 82,5 $. Se prefieren ventas en rebotes a 81,8-82,5 $; un titular sobre Irán puede invalidarlo de golpe."
+        "bias_note": "Sesgo bajista mientras siga por debajo de 82,5 $, dentro del balance 77-82,5 $. Tres días sin mercado con tensión en Irán y el mar Rojo elevan el riesgo de hueco al alza, así que no conviene anticiparse."
       },
       {
         "id": "gc",
@@ -320,16 +331,16 @@
         "balance_zone_low": null,
         "weekly_dva_condition": "imbalance_dissonance",
         "price_vs_weekly_pva": "inside_pVA",
-        "overnight_context": "Rebote de cerca del 1% en el spot, desde unos 3.621 $ hasta 3.656 $; el futuro de febrero llegó a 3.672,90 $ (+1,5%). La racha de cuatro cierres bajistas terminó el miércoles.",
+        "overnight_context": "Sin negociación hoy. El jueves el futuro de febrero liquidó en torno a 3.646,70 $ (+0,8%), después de haber llegado a 3.672,90 $.",
         "adr_avg_points": 65,
-        "overnight_range_pct_adr": 60,
-        "remaining_adr_pct": 40,
-        "rvol_premarket": "avg",
+        "overnight_range_pct_adr": 0,
+        "remaining_adr_pct": 100,
+        "rvol_premarket": "below_avg",
         "setup_priority": "wait",
         "active_red_flags": [
           "none"
         ],
-        "bias_note": "El imbalance bajista pierde claridad al recuperar 3.635 $, pero no queda invalidado por debajo de 3.685 $. Con buena parte del rango diario ya consumido, no perseguir el rebote ni vender sin rechazo claro en 3.685 $."
+        "bias_note": "Neutral: dos cierres al alza restan claridad al imbalance bajista, pero el precio sigue por debajo de 3.685 $. Vender solo con rechazo claro en esa zona; por encima, el sesgo bajista queda anulado."
       }
     ]
   },
@@ -342,10 +353,10 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "EE.UU. y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027; la bolsa continental apenas reacciona.",
-      "news_summary": "El Shanghái Composite subió un 0,14% y el ChiNext un 0,48%, con menos volumen. La prórroga elimina el vencimiento del 10 de enero; impacto probable: positivo para el fondo, aunque frenado por la ley de chips pendiente y las posibles represalias de Pekín. También influye el tipo EUR/CNY. Un PMI oficial por encima de 50 (49,4 en noviembre) favorecería la posición; otro dato en contracción la perjudicaría.",
-      "technical_note": "Cotización actual del ETF: dato no disponible (una sola fuente indica unos 4,75 € el 23-dic, sin contrastar; entrada en 4,69 €). Shanghái cerró en 3.583,72, con resistencia en 3.595; el CSI 300 acabó casi plano, en torno a 3.929, con resistencia en 4.000.",
+      "bias": "bearish",
+      "key_headline": "La bolsa continental cae un 0,7% después de que Trump confirme que firmará la ley de chips.",
+      "news_summary": "El Shanghái Composite cede un 1,7% en la semana pese a la prórroga de la tregua comercial. Impacto probable: la ley y las represalias prometidas por Pekín pesan sobre la tecnología china, mientras que la fortaleza del yuan (fijación en 6,7040, la más firme desde 2022) amortigua parte de la caída en euros. Un PMI oficial por encima de 50 (49,4 en noviembre) favorecería la posición; otro dato en contracción la perjudicaría.",
+      "technical_note": "Cotización actual del ETF: dato no disponible; Xetra está cerrada (último cierre localizado: 4,85 € el 18-dic; entrada en 4,69 €). Shanghái cerró en torno a 3.557 y el CSI 300 en 3.902, según fuentes secundarias; soporte redondo en 3.550 y 3.900, resistencia en 3.595 y 4.000.",
       "next_catalyst": {
         "date": "2026-12-31",
         "label": "PMI oficiales (NBS) de China de diciembre"
@@ -354,32 +365,32 @@
     {
       "ticker": "BABA",
       "name": "Alibaba Group (ADR)",
-      "price": 85.12,
-      "prev_close": 84.65,
-      "change_pct": 0.56,
+      "price": 85.29,
+      "prev_close": 85.12,
+      "change_pct": 0.2,
       "direction": "up",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "La tregua comercial entre EE.UU. y China se prorroga hasta julio de 2027, pero Alibaba cede un 0,1% en Hong Kong.",
-      "news_summary": "El ADR subió un 0,6% el miércoles; hoy el Hang Seng ganó un 0,5% en media sesión sin la ayuda de Alibaba ni de Tencent (-0,4%). Impacto probable: la prórroga reduce el riesgo arancelario, pero la ley de chips aún amenaza su negocio de nube e IA. Trump tiene hasta el 1 de enero para decidir: un veto la favorecería y la firma la perjudicaría.",
-      "technical_note": "Cerró en 85,12 $ (rango 83,95-85,27 $), por debajo de la entrada (109,12 $) y en tendencia bajista. Soporte en 82,7 $ y 80,96 $ (mínimo de 52 semanas); resistencia en 88 $.",
+      "bias": "bearish",
+      "key_headline": "Trump firmará la ley de chips, que incluye límites al acceso remoto a computación en la nube y afecta a Alibaba.",
+      "news_summary": "El ADR subió un 0,2% el jueves y Hong Kong no abre hoy, así que la noticia aún no se refleja del todo. Según Maybank, entre el 23% y el 24% de la capacidad china de computación para IA está en centros de datos en el extranjero, lo que deja expuesta a Alibaba. Impacto probable: negativo para nube e IA; unas normas suaves la favorecerían y las represalias de Pekín la perjudicarían.",
+      "technical_note": "Cerró en 85,29 $, muy por debajo de la entrada (109,12 $) y en tendencia bajista. Soporte en 82,7 $ y 80,96 $ (mínimo de 52 semanas); resistencia en 88 $.",
       "next_catalyst": {
         "date": "2027-01-01",
-        "label": "Fecha límite de Trump para la ley de chips"
+        "label": "Fecha límite de la firma de la ley de chips"
       }
     },
     {
       "ticker": "CAT",
       "name": "Caterpillar",
-      "price": 586.4,
-      "prev_close": 574.32,
-      "change_pct": 2.1,
+      "price": 588.78,
+      "prev_close": 586.4,
+      "change_pct": 0.41,
       "direction": "up",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "Caterpillar sube un 2,1% después de que Barclays mejore su recomendación por el ciclo de reposición de equipos mineros.",
-      "news_summary": "Barclays cita la mejora de los fundamentales, la demanda de reposición y las infraestructuras. Impacto probable: compensa a corto plazo la demanda colectiva sobre los centros de datos, aún sin resolver. En contra, los bienes duraderos cayeron un 1,6% en noviembre y los de capital subyacentes un 1,5%. Unas actas de la Fed menos duras la favorecerían; un tono agresivo la perjudicaría.",
-      "technical_note": "Cerró en 586,40 $, cerca del máximo del día (586,69 $) y de nuevo por encima de la entrada (582,45 $). Supera la resistencia de 583 $, con siguiente referencia en 600 $; soporte en 570 $.",
+      "key_headline": "Caterpillar suma un 0,4% y consolida la subida que siguió a la mejora de recomendación de Barclays.",
+      "news_summary": "No hay noticias propias nuevas; Barclays apoya su mejora en el ciclo de reposición de equipos mineros. Impacto probable: el tono favorable del mercado sostiene el valor, aunque la caída de los bienes duraderos en noviembre y el 10 años en el 5,03% limitan el recorrido. Unas actas de la Fed menos duras la favorecerían; un tono agresivo la perjudicaría.",
+      "technical_note": "Cerró en 588,78 $, por encima de la entrada (582,45 $). Soporte en 583 $ y 570 $; resistencia en 600 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -388,15 +399,15 @@
     {
       "ticker": "CAVA",
       "name": "CAVA Group",
-      "price": 56.0,
-      "prev_close": 54.22,
-      "change_pct": 3.28,
-      "direction": "up",
+      "price": 54.37,
+      "prev_close": 56.0,
+      "change_pct": -2.91,
+      "direction": "down",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "CAVA rebota un 3,3% hasta 56 $ en una sesión alcista generalizada, sin noticias corporativas identificadas.",
-      "news_summary": "Impacto probable: el movimiento responde al apetito por riesgo más que a la empresa. El empleo sigue firme (181.000 peticiones de desempleo), pero el PCE subyacente en el 3,4% y la caída de la confianza limitan el gasto discrecional. Unas actas de la Fed moderadas la favorecerían; un tono duro la perjudicaría. Resultados hacia el 23-feb (fecha estimada).",
-      "technical_note": "Cerró en 56,00 $, por debajo de la entrada (58,06 $). Supera 55,3 $ y apunta a 57 $; soporte en 54,2 $ y 53,2 $.",
+      "bias": "bearish",
+      "key_headline": "CAVA cae un 2,9% en una sesión alcista y devuelve casi todo el rebote del miércoles, sin causa identificada.",
+      "news_summary": "El volumen fue muy inferior al habitual, por lo que puede haber ruido de sesión festiva. Impacto probable: la debilidad relativa refleja las dudas sobre el consumo en restaurantes y unos márgenes a la baja desde los resultados de noviembre. Unas actas de la Fed moderadas la favorecerían; un tono duro la perjudicaría.",
+      "technical_note": "Cerró en 54,37 $, cerca del mínimo del día (54,29 $) y por debajo de la entrada (58,06 $). Soporte en 54,2 $ y 53,2 $; resistencia en 56,5 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -411,9 +422,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "Celsius cierra casi plana en 35,20 $ pese a la mejora de Weiss Ratings a mantener; el strike de 55 $ sigue fuera de alcance.",
-      "news_summary": "La acción no acompañó la subida del mercado y la ampliación de 300 M$ en recompras ya está en el precio. Impacto probable: la CALL comprada tiende a perder todo su valor salvo un movimiento extraordinario. Los resultados se esperan a finales de febrero (fecha estimada), después del vencimiento, y no se conoce un catalizador de empresa anterior.",
-      "technical_note": "Prima: dato no disponible. Subyacente en 35,20 $ frente al strike de 55 $: OTM, necesita subir un 56,3% en 22 días. Quedan menos de 30 días: la pérdida de valor temporal es máxima.",
+      "key_headline": "A tres semanas del vencimiento, Celsius sigue en la zona de 35 $, muy lejos del strike de 55 $.",
+      "news_summary": "No se han encontrado noticias nuevas; la ampliación de recompras de 300 M$ no evitó la caída del lunes. Impacto probable: la CALL comprada tiende a perder todo su valor salvo un movimiento extraordinario. Los resultados se esperan hacia el 25 de febrero (fecha estimada), después del vencimiento.",
+      "technical_note": "Prima: dato no disponible. Subyacente en 35,20 $ (cierre del miércoles; el del jueves no se ha podido verificar) frente al strike de 55 $: OTM, necesita subir un 56,3% en 21 días. Quedan menos de 30 días: la pérdida de valor temporal es máxima.",
       "next_catalyst": {
         "date": "2027-01-15",
         "label": "Vencimiento de la opción"
@@ -422,15 +433,15 @@
     {
       "ticker": "DPZ",
       "name": "Domino's Pizza",
-      "price": 372.15,
-      "prev_close": 365.12,
-      "change_pct": 1.93,
+      "price": 378.61,
+      "prev_close": 372.15,
+      "change_pct": 1.74,
       "direction": "up",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "Domino's sube un 1,9% hasta 372,15 $ y se acerca a la resistencia de 374 $, sin noticias propias relevantes.",
-      "news_summary": "La subida acompaña al mercado. Impacto probable: su perfil de precio asequible ayuda con una confianza del consumidor débil, mientras que la inflación subyacente del 3,4% presiona costes y valoración. El dividendo de 1,99 $ se paga el 30-dic, el mismo día que las actas de la Fed: un tono moderado la favorecería y uno duro la perjudicaría.",
-      "technical_note": "Cerró en 372,15 $ (rango 366,49-372,86 $), muy por encima de la entrada (306,75 $). Resistencia en 374 $; soporte en 366 $ y 360 $.",
+      "key_headline": "Domino's sube un 1,7% hasta 378,61 $ y rompe la resistencia de 374 $, sin noticias corporativas relevantes.",
+      "news_summary": "Zacks la destaca como valor con fuerte momento, un apoyo menor. Impacto probable: su perfil asequible la beneficia frente a otros restaurantes con un consumidor cauto, aunque la inflación subyacente del 3,4% presiona los costes. El dividendo de 1,99 $ se paga el día 30, el mismo de las actas de la Fed: un tono moderado la favorecería y uno duro la perjudicaría.",
+      "technical_note": "Cerró en 378,61 $, muy por encima de la entrada (306,75 $). La zona de 372-374 $ pasa a soporte; resistencia en 385 $ y 400 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Pago del dividendo trimestral (1,99 $)"
@@ -439,18 +450,18 @@
     {
       "ticker": "HOOD",
       "name": "Robinhood Markets",
-      "price": 75.76,
-      "prev_close": 75.31,
-      "change_pct": 0.6,
+      "price": 76.64,
+      "prev_close": 75.76,
+      "change_pct": 1.16,
       "direction": "up",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "Robinhood avanza un 0,6% hasta 75,76 $, con menos fuerza que el Nasdaq y con el bitcoin estable en torno a 47.500 $.",
-      "news_summary": "Registró un documento 8-K el 23 de diciembre y hay titulares sobre el paquete retributivo de su consejero delegado; no se ha podido verificar el detalle. Impacto probable: el volumen de acciones de noviembre da apoyo, mientras la actividad en criptomonedas sigue floja. El vencimiento de opciones de bitcoin de mañana puede mover el sector: un bitcoin sobre 49.250 $ la favorecería y por debajo de 46.000 $ la perjudicaría.",
-      "technical_note": "Cerró en 75,76 $ (rango 74,16-76,36 $), por encima de la entrada (73,91 $). Soporte en 74,2 $ y 72,75 $; resistencia en 78,45 $.",
+      "key_headline": "Robinhood sube un 1,2% el jueves y el bitcoin recupera hoy los 50.000 $, un factor favorable para el lunes.",
+      "news_summary": "Llegó a ganar más de un 4% antes de la apertura, pero perdió casi todo el impulso durante la sesión. También circula el paquete retributivo de su consejero delegado, que podría alcanzar 17.000 M$. Impacto probable: un bitcoin por encima de 50.000 $ el lunes favorecería la actividad en criptomonedas; volver por debajo de 48.000 $ la perjudicaría.",
+      "technical_note": "Cerró en 76,64 $, por encima de la entrada (73,91 $), aunque un 15% por debajo de su media de 200 sesiones (90,12 $). Soporte en 74,2 $; resistencia en 78,45 $.",
       "next_catalyst": {
-        "date": "2026-12-25",
-        "label": "Vencimiento de opciones de bitcoin en Deribit"
+        "date": "2026-12-30",
+        "label": "Actas de la Fed (reunión 8-9 dic)"
       }
     },
     {
@@ -462,9 +473,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "El crudo cae un 3,6% el miércoles y alivia el coste del diésel, un factor favorable para Knight-Swift.",
-      "news_summary": "No se han encontrado noticias propias. Impacto probable: el combustible más barato ayuda a los márgenes, aunque la caída del 1,6% en bienes duraderos apunta a menos carga industrial. A medio plazo, la reducción de capacidad apoya subidas de tarifas en 2027. Unas actas de la Fed moderadas favorecerían a este sector cíclico; un tono duro lo perjudicaría.",
-      "technical_note": "Cierre del miércoles: dato no disponible (el martes cerró en 58,06 $; entrada en 61,31 $). Resistencia en 59 $ y 61,6 $; soporte en 57,4 $.",
+      "key_headline": "Las tarifas spot de camión suben un 2,5% semanal, un factor de apoyo para Knight-Swift.",
+      "news_summary": "No se han encontrado noticias relevantes de la empresa, salvo la venta de acciones por parte de un congresista. DAT sitúa la tarifa de furgón seco en 2,55 $ por milla sin combustible. Impacto probable: positivo para las tarifas de 2027, aunque enero suele traer una pausa estacional. Unas actas de la Fed moderadas la favorecerían; un tono duro la perjudicaría.",
+      "technical_note": "Cierre del jueves: dato no disponible (el martes cerró en 58,06 $ y una fuente sitúa la apertura del jueves en 58,99 $; entrada en 61,31 $). Resistencia en 59 $ y 61,6 $; soporte en 57,4 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -478,10 +489,10 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "bullish",
-      "key_headline": "Karman cede un 0,6% hasta 38,33 $ y consolida tras la caída del 7% del martes, sin noticias nuevas.",
-      "news_summary": "Los acuerdos de 950 M$ anunciados el lunes siguen siendo el argumento principal. Impacto probable: neutral a corto plazo para la CALL comprada, que continúa dentro de dinero. Los resultados del 4T (24-25 de marzo, previstos) llegan antes del vencimiento: buena ejecución y márgenes la favorecerían; retrasos la perjudicarían.",
-      "technical_note": "Prima: dato no disponible. Subyacente en 38,33 $ (una sola fuente) frente al strike de 30 $: ITM, un 27,8% por encima, con 175 días al vencimiento. Soporte en 38,1 $ y resistencia en 39,2 $ y 41,5 $.",
+      "bias": "neutral",
+      "key_headline": "Karman cede un 0,9% hasta 37,99 $ y pierde el soporte de 38,1 $, sin noticias nuevas.",
+      "news_summary": "Es la tercera caída seguida tras el salto por los acuerdos de 950 M$ del lunes. Impacto probable: ligera pérdida de valor para la CALL comprada, que sigue dentro de dinero. Los resultados del 4T (hacia el 24 de marzo, previstos) llegan antes del vencimiento: buena ejecución la favorecería; retrasos o márgenes débiles la perjudicarían.",
+      "technical_note": "Prima: dato no disponible. Subyacente en 37,99 $ (una sola fuente) frente al strike de 30 $: ITM, un 26,6% por encima, con 174 días al vencimiento. Resistencia en 39,1 $ y 41,5 $; soporte redondo en 36 $.",
       "next_catalyst": {
         "date": "2027-03-24",
         "label": "Resultados 4T 2026 de Karman (previsto)"
@@ -495,10 +506,10 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "Los bienes duraderos caen un 1,6% en noviembre, un dato poco favorable para la carga industrial de Landstar.",
-      "news_summary": "No se han encontrado noticias propias. Impacto probable: menos pedidos industriales limitan los volúmenes, aunque el PIB del 3T (+4,3%) y el diésel más barato lo compensan en parte. Los resultados del 4T, previstos para el 27 de enero, son la próxima prueba: mejores tarifas la favorecerían y unos volúmenes débiles la perjudicarían.",
-      "technical_note": "Cierre del miércoles: dato no disponible (el martes cerró en 147,07 $; entrada en 145,34 $). Soporte en 145 $ y resistencia en 148-152 $.",
+      "bias": "bullish",
+      "key_headline": "Las tarifas de plataforma suben un 32% interanual, un segmento importante para Landstar.",
+      "news_summary": "DAT las sitúa en 2,79 $ por milla sin combustible, con un alza semanal del 3,1%. Impacto probable: favorable para los ingresos por carga, aunque el avance se debe más a la falta de capacidad que al volumen. Los resultados del 4T, previstos para el 27 de enero, lo pondrán a prueba: mejores tarifas la favorecerían y unos volúmenes débiles la perjudicarían.",
+      "technical_note": "Cierre del jueves: dato no disponible (el miércoles cerró en 149,66 $, +1,8%, y a media sesión del jueves rondaba 150,2 $; entrada en 145,34 $). Soporte en 147 $ y 145 $; resistencia en 152 $.",
       "next_catalyst": {
         "date": "2027-01-27",
         "label": "Resultados 4T 2026 de Landstar (previsto)"
@@ -507,15 +518,15 @@
     {
       "ticker": "LULU",
       "name": "Lululemon Athletica",
-      "price": 95.47,
-      "prev_close": 91.71,
-      "change_pct": 4.1,
+      "price": 96.18,
+      "prev_close": 95.47,
+      "change_pct": 0.74,
       "direction": "up",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Lululemon sube un 4,1% hasta 95,47 $ y prolonga el rebote asociado a las compras de Michael Burry.",
-      "news_summary": "Es la segunda subida seguida, sin una causa confirmada más allá del interés de Burry. Impacto probable: el cierre de cortos puede extender el rebote, pero persisten las ventas débiles en América y un 2027 de transición. El 4 de enero vence el plazo para liderar la demanda colectiva, un foco de titulares negativos.",
-      "technical_note": "Cerró en 95,47 $ (rango 91,44-95,74 $), aún por debajo de la entrada (97,98 $). Supera 92,4 $, que pasa a soporte; resistencia en 98 $ y 100 $.",
+      "key_headline": "Lululemon suma un 0,7% y encadena tres subidas, con el rebote perdiendo velocidad cerca de los 98 $.",
+      "news_summary": "No hay noticias nuevas confirmadas; el rebote se asocia al interés de Michael Burry. Impacto probable: el cierre de cortos puede prolongarlo, pero la acción acumula una caída superior al 50% en 2026 y la demanda en América sigue débil. El plazo procesal del 4 de enero puede generar titulares negativos; indicios de buenas ventas navideñas la favorecerían.",
+      "technical_note": "Cerró en 96,18 $, todavía por debajo de la entrada (97,98 $). Soporte en 92,4 $ y 87,81 $ (mínimo de 52 semanas); resistencia en 98 $ y 100 $.",
       "next_catalyst": {
         "date": "2027-01-04",
         "label": "Plazo procesal de la demanda colectiva"
@@ -524,15 +535,15 @@
     {
       "ticker": "NOW",
       "name": "ServiceNow",
-      "price": 78.08,
-      "prev_close": 78.9,
-      "change_pct": -1.04,
-      "direction": "down",
+      "price": 80.26,
+      "prev_close": 78.08,
+      "change_pct": 2.79,
+      "direction": "up",
       "position_status": "open",
-      "bias": "bearish",
-      "key_headline": "ServiceNow cae un 1% en plena subida del mercado, mientras se suceden los avisos de demandas colectivas.",
-      "news_summary": "Las demandas se refieren a la caída del 27% del 29 de octubre y a la información sobre su cartera de contratos (cRPO). Wells Fargo mantiene sobreponderar con objetivo de 150 $. Impacto probable: la debilidad relativa indica que el dinero vuelve a los semiconductores y no al software. Unas actas de la Fed moderadas la aliviarían; un tono duro la perjudicaría.",
-      "technical_note": "Cerró en 78,08 $, muy por debajo de la entrada (129,53 $). Soporte en 74,24 $ (mínimo de 52 semanas) y resistencia en 81,7 $.",
+      "bias": "neutral",
+      "key_headline": "ServiceNow rebota un 2,8% con las compras de fin de año, su mejor señal relativa de la semana.",
+      "news_summary": "No se identifica una causa propia: Benzinga lo vincula al tono estacional del mercado. Las opiniones están divididas, con Wells Fargo en 150 $ y KeyCorp en 70 $. Impacto probable: alivio técnico, con las demandas colectivas y las dudas sobre la IA aún presentes. Unas actas de la Fed moderadas la favorecerían; un tono duro la perjudicaría.",
+      "technical_note": "Cerró en 80,26 $, en máximos del día (80,27 $) pero muy por debajo de la entrada (129,53 $). Resistencia en 81,7 $; soporte en 78 $ y 74,24 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -547,26 +558,26 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "bearish",
-      "key_headline": "NVIDIA rebota un 4,4% hasta 140,81 $ y se informa de que SpaceX podría comprarle chips por unos 250.000 M$ en 2027.",
-      "news_summary": "La tregua con China y la noticia de SpaceX, aún no confirmada como contrato, sostienen el rebote. Impacto probable: alivio para la CALL comprada, insuficiente por la distancia al strike. Trump debe decidir sobre la ley de chips antes del 1 de enero: un veto la favorecería y la firma la perjudicaría. Los resultados de febrero (fecha sin confirmar) caen antes del vencimiento.",
-      "technical_note": "Prima: dato no disponible. Subyacente en 140,81 $ al cierre (unos 140,5 $ en premarket) frente al strike de 200 $: OTM, necesita subir un 42,0% en 85 días. Soporte en 134,9 $ y resistencia en 141,4 $.",
+      "key_headline": "Trump confirma que firmará la ley que veta la venta de chips avanzados a China; NVIDIA cierra con un alza del 0,7%.",
+      "news_summary": "La norma mantiene al menos 18 meses la prohibición de exportar chips Blackwell y similares. La acción cayó a mínimos del día con la noticia y después se recuperó, apoyada por el posible pedido de SpaceX de 250.000 M$, sin confirmar. Impacto probable: la ley limita el potencial de la CALL comprada; la confirmación del pedido la favorecería y las represalias chinas la perjudicarían. Los resultados de febrero (fecha sin confirmar) caen antes del vencimiento.",
+      "technical_note": "Prima: dato no disponible. Subyacente en 141,83 $ frente al strike de 200 $: OTM, necesita subir un 41,0% en 84 días. Soporte en 134,9 $; resistencia en 143,5 $, zona alcanzada el jueves.",
       "next_catalyst": {
         "date": "2027-01-01",
-        "label": "Fecha límite de Trump para la ley de chips"
+        "label": "Fecha límite de la firma de la ley de chips"
       }
     },
     {
       "ticker": "PEP",
       "name": "PepsiCo",
-      "price": 139.4,
-      "prev_close": 139.21,
-      "change_pct": 0.14,
+      "price": 141.93,
+      "prev_close": 139.7,
+      "change_pct": 1.6,
       "direction": "up",
       "position_status": "open",
       "bias": "bullish",
-      "key_headline": "PepsiCo sube un 0,1% y consolida por encima de 139 $, rezagada en una sesión favorable a la tecnología.",
-      "news_summary": "No se han identificado noticias propias. Impacto probable: la vuelta del apetito por riesgo resta interés a los valores defensivos, y el 10 años en el 5,02% compite con su dividendo. Unas actas de la Fed moderadas favorecerían la posición; un tono duro, con rendimientos al alza, la perjudicaría.",
-      "technical_note": "Cerró en 139,40 $ según el histórico de Yahoo (rango 139,24-140,15 $), por encima de la entrada (134,98 $). Resistencia en 140,2 $ y 142 $; soporte en 136,5 $ y 135 $.",
+      "key_headline": "PepsiCo sube un 1,6% y supera la resistencia de 140,2 $, sin noticias propias.",
+      "news_summary": "El avance es mayor que el del mercado, señal de que también se compran valores defensivos. Impacto probable: positivo, aunque el 10 años en el 5,03% sigue compitiendo con su dividendo. Unas actas de la Fed moderadas favorecerían la posición; un tono duro, con rendimientos al alza, la perjudicaría.",
+      "technical_note": "Cerró en 141,93 $ (rango 139,90-142,09 $), por encima de la entrada (134,98 $). El cierre previo aparece como 139,70 $ en varias fuentes, frente a los 139,40 $ del informe de ayer. Resistencia en 142,1 $ y 145 $; soporte en 140 $ y 136,5 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -581,9 +592,9 @@
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "La plata rebota un 1,7% hasta la zona de 42,5-42,7 $/oz, con el dólar en pausa y el ratio oro/plata bajando a 85,7.",
-      "news_summary": "El metal sube pese a que el PCE subyacente marcó un 3,4%, máximo de tres años. Impacto probable: positivo a corto plazo para el ETC, pero con techo por el 10 años en el 5,02%, la Fed y una demanda total que se estima un 5% menor en 2026. Unas actas moderadas el día 30 lo favorecerían; un tono duro lo perjudicaría.",
-      "technical_note": "Cotización actual del ETC: dato no disponible (último cierre localizado: 38,71 $ el 18-dic; entrada en 47,03). En la plata, soporte en 40,7-40,9 $ y resistencia en 43,6 $ y 44,3 $.",
+      "key_headline": "La plata cierra la semana en torno a 42,6 $/oz tras subir un 1,4% el jueves, con el dólar algo más débil.",
+      "news_summary": "Los inventarios registrados en COMEX han bajado un 28% en un mes, un apoyo para el precio, pero la demanda industrial se estima un 3% menor en 2026 por el menor uso en paneles solares. Impacto probable: neutral para el ETC, con techo por la Fed y el 10 años en el 5,03%. Unas actas moderadas lo favorecerían; un tono duro lo perjudicaría.",
+      "technical_note": "Cotización actual del ETC: dato no disponible; Londres está cerrada (último cierre localizado: 38,71 $ el 18-dic; entrada en 47,03). En la plata, soporte en 42 $ y 40,7-40,9 $; resistencia en 43,6 $ y 44,3 $. Ratio oro/plata cercano a 85.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -597,27 +608,27 @@
       "change_pct": null,
       "direction": "flat",
       "position_status": "open",
-      "bias": "neutral",
-      "key_headline": "El Nasdaq 100 sube un 1,22% el miércoles, cerca de un +3,7% teórico para el producto, con Nvidia y la tregua con China.",
-      "news_summary": "El rebote casi borra la caída del martes, pero dos días de vaivén dejan desgaste por el reajuste diario. Impacto probable: positivo si los futuros (+0,2-0,4%) se confirman, con el 10 años en el 5,02% como freno. Un veto a la ley de chips lo favorecería; la firma o unas actas duras de la Fed lo perjudicarían.",
-      "technical_note": "Cotización del ETP: dato no disponible (entrada en 256,28 €). El Nasdaq 100 cerró en 27.865,04, con soporte en 27.414 y resistencia en 27.898.",
+      "bias": "bullish",
+      "key_headline": "El Nasdaq 100 gana un 0,5% y recupera los 28.000 puntos, cerca de un +1,5% teórico para el producto.",
+      "news_summary": "Los chips cedieron terreno al anunciar Trump que firmará la ley de exportación, aunque la mayoría se recuperó. Impacto probable: positivo si el índice aguanta los 28.000; como Milán ha estado cerrada, el lunes puede abrir con hueco. Unas actas de la Fed moderadas lo favorecerían; las represalias de China o un tono duro lo perjudicarían por triplicado.",
+      "technical_note": "Cotización del ETP: dato no disponible (una fuente indicaba 277,78 € el 22-dic, sin contrastar; entrada en 256,28 €). El Nasdaq 100 cerró en 28.003,51, con soporte en 27.865 y resistencia en 28.118 y 28.600.",
       "next_catalyst": {
         "date": "2027-01-01",
-        "label": "Fecha límite de Trump para la ley de chips"
+        "label": "Fecha límite de la firma de la ley de chips"
       }
     },
     {
       "ticker": "UBER",
       "name": "Uber Technologies",
-      "price": 61.22,
-      "prev_close": 60.92,
-      "change_pct": 0.49,
+      "price": 61.67,
+      "prev_close": 61.22,
+      "change_pct": 0.74,
       "direction": "up",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "Uber sube un 0,5% y se alía con Pony AI y Verne para ofrecer viajes autónomos en Berlín.",
-      "news_summary": "Además, la justicia federal bloqueó la ley de Nueva York que limitaba la desactivación de repartidores, favorable para las plataformas. Impacto probable: ambas noticias apoyan el rebote, aunque sigue abierto el debate sobre la competencia de Waymo y Tesla. Unas actas de la Fed moderadas lo favorecerían; un tono duro o nuevas rebajas de recomendación lo perjudicarían.",
-      "technical_note": "Cerró en 61,22 $ (rango 60,57-61,60 $), por debajo de la entrada (69,48 $). Resistencia en 61,6 $ y 63-65 $; soporte en 60,3 $ y 58,9 $.",
+      "key_headline": "Uber sube un 0,7% y acumula cerca de un 4,7% en la semana, sin noticias nuevas.",
+      "news_summary": "Sigue apoyada por la alianza con Pony AI y Verne en Berlín. Impacto probable: el rebote continúa, pero persisten las dudas sobre la competencia de los robotaxis y el menor crecimiento en EE.UU. Unas actas de la Fed moderadas lo favorecerían; nuevas rebajas de recomendación lo perjudicarían.",
+      "technical_note": "Cerró en 61,67 $, por debajo de la entrada (69,48 $). Resistencia en 63-65 $; soporte en 60,3 $ y 58,9 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
@@ -626,15 +637,15 @@
     {
       "ticker": "VITL",
       "name": "Vital Farms",
-      "price": null,
-      "prev_close": null,
-      "change_pct": null,
+      "price": 9.34,
+      "prev_close": 9.34,
+      "change_pct": 0.0,
       "direction": "flat",
       "position_status": "open",
       "bias": "neutral",
-      "key_headline": "La venta de 46.500 acciones de Matthew O'Hayer, la segunda del mismo tamaño en diciembre, sigue pesando en Vital Farms.",
-      "news_summary": "Vendió el 18-dic a unos 9,61 $, tras otra operación igual el 3-dic. Impacto probable: el goteo de ventas limita el rebote, aunque los importes son pequeños (unos 0,45 M$ cada una). El huevo convencional barato y la débil confianza del consumidor presionan al producto premium. Unas actas de la Fed moderadas ayudarían al consumo; un tono duro lo perjudicaría.",
-      "technical_note": "Cierre del miércoles: dato no disponible. La entrada está en 8,30 $; soporte en 9,0 $ y 7,95 $ (mínimo de 52 semanas), resistencia en 9,9-10 $.",
+      "key_headline": "Vital Farms cierra plana en 9,34 $, con los analistas recortando sus precios objetivo.",
+      "news_summary": "Stifel tiene el objetivo en 9 $ y DA Davidson en 14 $, ambos con recomendación neutral. Impacto probable: el huevo convencional barato y la cautela del consumidor siguen presionando al producto premium, y las ventas recientes de Matthew O'Hayer no ayudan. Unas actas de la Fed moderadas apoyarían el consumo; un tono duro lo perjudicaría.",
+      "technical_note": "Cerró en 9,34 $ (rango 9,26-9,54 $), según la web de la empresa, por encima de la entrada (8,30 $). Soporte en 9,0 $ y 7,95 $ (mínimo de 52 semanas); resistencia en 9,9-10 $.",
       "next_catalyst": {
         "date": "2026-12-30",
         "label": "Actas de la Fed (reunión 8-9 dic)"
